@@ -103,9 +103,27 @@ const signatureSlides: Record<Locale, { first: string; second: string; descripti
 // Preview photography of the actual Bishkek State University campus.
 // External sources are temporary; replace with approved locally hosted BSU photos before launch.
 const campusPhotos = [
-  { url: "https://cdn-1.aki.kg/st_gallery/24/984124.7d8b588e322af6c4dc7ce1a0c29cba70.jpg", position: "center 50%" },
-  { url: "https://www.siluxgc.com/image/2024-01-13/1195823654929203200.jpg", position: "center center" },
-  { url: "https://cdn.ruwiki.ru/commonswiki/files/thumb/2/27/BHU_fantan.jpg/1200px-BHU_fantan.jpg", position: "center center" },
+  {
+    main: "/images/home/bsu-main-entrance.webp",
+    secondary: "https://cdn-1.aki.kg/st_gallery/24/984124.7d8b588e322af6c4dc7ce1a0c29cba70.jpg",
+    mainFallback: "/images/home/bsu-main-entrance.webp",
+    secondaryFallback: "/images/home/bsu-courtyard.webp",
+    mainPosition: "center 48%", secondaryPosition: "center center"
+  },
+  {
+    main: "/images/home/bsu-sunlit-campus.webp",
+    secondary: "https://www.siluxgc.com/image/2024-01-13/1195823654929203200.jpg",
+    mainFallback: "/images/home/bsu-sunlit-campus.webp",
+    secondaryFallback: "/images/home/bsu-courtyard.webp",
+    mainPosition: "center 52%", secondaryPosition: "center center"
+  },
+  {
+    main: "/images/home/bsu-golden-campus.webp",
+    secondary: "https://cdn.ruwiki.ru/commonswiki/files/thumb/2/27/BHU_fantan.jpg/1200px-BHU_fantan.jpg",
+    mainFallback: "/images/home/bsu-golden-campus.webp",
+    secondaryFallback: "/images/home/bsu-courtyard.webp",
+    mainPosition: "center 48%", secondaryPosition: "center center"
+  }
 ] as const;
 
 const motionLabels: Record<Locale,{previous:string;next:string;facultyPrevious:string;facultyNext:string;intro:string}> = {
@@ -217,12 +235,14 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
         <div className="bsu-portal-gallery" aria-label={c.photoLabel}>
           <div className="bsu-portal-massive" aria-hidden="true">БГУ</div>
           <div className="bsu-portal-frame bsu-portal-frame-one">
-            {campusPhotos.map((photo,index)=><div key={photo.url} className={`bsu-portal-image${activeSlide===index?' is-on':''}`} style={{backgroundImage:`url("${photo.url}")`,backgroundPosition:photo.position}} aria-hidden="true"/>)}
+            {campusPhotos.map((photo,index)=><div key={index} className={`bsu-portal-image${activeSlide===index?' is-on':''}`} style={{backgroundImage:`url("${photo.main}"), url("${photo.mainFallback}")`,backgroundPosition:`${photo.mainPosition}, ${photo.mainPosition}`,backgroundSize:"cover, cover",backgroundRepeat:"no-repeat"}} aria-hidden="true"/>)}
+
             <div className="bsu-portal-overlay" />
             <div className="bsu-portal-frame-tag">01 / {locale === 'ru' ? 'КАМПУС' : locale === 'ky' ? 'КАМПУС' : locale === 'en' ? 'CAMPUS' : '校园'}</div>
           </div>
           <div className="bsu-portal-frame bsu-portal-frame-two" aria-hidden="true">
-            {campusPhotos.map((photo,index)=><div key={photo.url} className={`bsu-portal-image${activeSlide===index?' is-on':''}`} style={{backgroundImage:`url("${photo.url}")`,backgroundPosition:photo.position}}/>)}
+            {campusPhotos.map((photo,index)=><div key={index} className={`bsu-portal-image${activeSlide===index?' is-on':''}`} style={{backgroundImage:`url("${photo.secondary}"), url("${photo.secondaryFallback}")`,backgroundPosition:`${photo.secondaryPosition}, ${photo.secondaryPosition}`,backgroundSize:"cover, cover",backgroundRepeat:"no-repeat"}} aria-hidden="true"/>)}
+
             <div className="bsu-portal-overlay" />
           </div>
           <div className="bsu-portal-ring" aria-hidden="true"><span>BSU</span><span>✳</span></div>

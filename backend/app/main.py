@@ -5,6 +5,7 @@ Run locally (from the backend/ folder):
 Then open http://127.0.0.1:8000/docs
 """
 from fastapi import FastAPI
+from . import translation_router
 from fastapi.responses import JSONResponse
 from sqlalchemy import text
 
@@ -28,6 +29,7 @@ for module in (faculties, departments, staff, programs, news, documents, content
     app.include_router(module.router, prefix=API_PREFIX)
 
 app.include_router(admin_router.router, prefix=API_PREFIX)
+app.include_router(translation_router.router, prefix=API_PREFIX)
 app.include_router(editorial_router.router, prefix=API_PREFIX)
 app.include_router(media_router.router, prefix=API_PREFIX)
 app.include_router(unit_profile_router.router, prefix=API_PREFIX)
