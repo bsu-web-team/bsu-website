@@ -13,6 +13,7 @@ const areas = [
 ];
 const detail = [
   { href: "/admin/editorial-review", title: "Новости", icon: Newspaper },
+  { href: "/admin/translations", title: "Переводы сайта", icon: FileText },
   { href: "/admin/staff-review", title: "Сотрудники", icon: Users },
   { href: "/admin/document-review", title: "Документы", icon: FileText },
 ];

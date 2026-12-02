@@ -1,7 +1,7 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, Building2, Globe } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import type { Locale } from "@/lib/i18n";
 import { partnerItems } from "@/lib/partners-carousel-data";
@@ -12,6 +12,14 @@ const labels = {
  en:{title:"International partners",u:"Universities",o:"Organisations and programmes",note:"List from BSU materials. Current agreement status is subject to confirmation.",prev:"Previous",next:"Next",pause:"Pause scrolling",play:"Resume scrolling",all:"All partners"},
  "zh-CN":{title:"国际合作伙伴",u:"大学",o:"组织与项目",note:"名单来自比什凯克国立大学资料。协议的当前状态有待确认。",prev:"上一项",next:"下一项",pause:"暂停滚动",play:"继续滚动",all:"全部合作伙伴"}
 } as const;
+function PartnerLogo({id,name}:{id:number;name:string}) {
+ const [failed,setFailed]=useState(false);
+ return <div className="bsu-logo-slot" title={name}>
+ {failed ? <span className="bsu-logo-fallback">{name}</span> :
+ /* eslint-disable-next-line @next/next/no-img-element */
+ <img src={`/images/partners/${id}.webp`} alt={name} width={320} height={160} loading="lazy" draggable={false} onError={()=>setFailed(true)}/>}
+ </div>;
+}
 function InfiniteRail({group,locale}:{group:"university"|"organization";locale:Locale}) {
  const t=labels[locale];
  const rail=useRef<HTMLDivElement>(null);
@@ -47,7 +55,7 @@ function InfiniteRail({group,locale}:{group:"university"|"organization";locale:L
    if(visible&&!document.hidden&&!reduce.matches&&!hovered&&!focused&&!paused&&!drag&&!touching&&now>manualUntil&&cycle){
     fractional+=dt*(group==="university"?0.035:0.028);
     const step=Math.floor(fractional);
-    if(step){fractional-=step;write(el.scrollLeft+step);wrap();}
+    if(step){fractional-=step;write(el.scrollLeft+(group==="university"?step:-step));wrap();}
    }else fractional=0;
    if(visible&&!document.hidden&&!reduce.matches)frame=requestAnimationFrame(tick);
   };
@@ -103,6 +111,6 @@ function InfiniteRail({group,locale}:{group:"university"|"organization";locale:L
    document.removeEventListener("visibilitychange",sync);reduce.removeEventListener("change",sync);
   };
  },[group,items.length]);
- return <section className="bsu-partner-group"><div className="bsu-partner-tools"><h3>{group==="university"?t.u:t.o} <small>{items.length}</small></h3></div><div ref={rail} className="bsu-partner-rail bsu-partner-infinite" tabIndex={0} role="region" aria-label={(group==="university"?t.u:t.o)+". "+instructions}>{[0,1,2].flatMap(copy=>items.map((p,i)=><article className="bsu-partner-card" key={copy+"-"+p.id} aria-hidden={copy!==1?true:undefined}><div className="bsu-partner-top"><span>{String(i+1).padStart(2,"0")} / BSU</span>{group==="university"?<Building2 size={23}/>:<Globe size={23}/>}</div><p>{p.names[locale]}</p></article>))}</div></section>;
+ return <section className="bsu-partner-group"><div className="bsu-partner-tools"><h3>{group==="university"?t.u:t.o} <small>{items.length}</small></h3></div><div ref={rail} className="bsu-partner-rail bsu-partner-infinite" tabIndex={0} role="region" aria-label={(group==="university"?t.u:t.o)+". "+instructions}>{[0,1,2].flatMap(copy=>items.map((p)=><article className="bsu-partner-card" key={copy+"-"+p.id} aria-hidden={copy!==1?true:undefined}><PartnerLogo id={p.id} name={p.names[locale]}/></article>))}</div></section>;
 }
 export default function PartnersCarousel({locale:fixedLocale,showLink=false}:{locale?:Locale;showLink?:boolean}){const {locale:uiLocale}=useLocale();const locale=fixedLocale??uiLocale;const t=labels[locale];return <section className="bsu-partners" lang={locale}><div className="bsu-partner-heading"><div><p>BSU / INTERNATIONAL</p><h2>{t.title}</h2></div>{showLink&&<Link href="/international/partners" className="bsu-partner-more">{t.all}<ArrowUpRight size={17}/></Link>}</div><p className="bsu-partner-note">{t.note}</p><InfiniteRail group="university" locale={locale}/><InfiniteRail group="organization" locale={locale}/></section>}
