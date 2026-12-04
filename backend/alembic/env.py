@@ -19,6 +19,7 @@ from app import staff_photo_models  # noqa: F401
 from app import document_workflow_models  # noqa: F401
 from app import program_workflow_models  # noqa: F401
 from app import structure_models  # noqa: F401
+from app import translation_models  # noqa: F401
 
 if context.config.config_file_name is not None:
     fileConfig(context.config.config_file_name)
