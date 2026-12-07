@@ -1,0 +1,25 @@
+# Dependabot: weekly pull requests for outdated or vulnerable dependencies.
+# Security alerts themselves must also be enabled in the repository settings
+# (Settings -> Code security -> Dependabot alerts / security updates).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: {interval: weekly}
+    open-pull-requests-limit: 5
+    groups:
+      npm-minor-and-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: pip
+    directory: /backend
+    schedule: {interval: weekly}
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: docker
+    directories: [/, /backend]
+    schedule: {interval: weekly}
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: monthly}
