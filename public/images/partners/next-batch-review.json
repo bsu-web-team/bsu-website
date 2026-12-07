@@ -1,0 +1,345 @@
+[
+  {
+    "id": 12,
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "status": "missing",
+    "tried": [],
+    "officialPage": "https://chesu.ru"
+  },
+  {
+    "id": 15,
+    "name": "Кубанский государственный университет",
+    "status": "missing",
+    "tried": [],
+    "officialPage": "https://kubsu.ru"
+  },
+  {
+    "id": 17,
+    "name": "Сибирский федеральный университет",
+    "status": "missing",
+    "tried": [
+      "https://sfu-kras.ru : Python: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l; Windows: ], WebExcep"
+    ],
+    "officialPage": "https://sfu-kras.ru"
+  },
+  {
+    "id": 9,
+    "name": "Российский государственный гуманитарный университет",
+    "status": "missing",
+    "tried": [
+      "https://rsuh.ru/bitrix/templates/rggu_new_testing/images/newlogo.svg : SVG requires cairosvg; image not converted"
+    ],
+    "officialPage": "https://rsuh.ru"
+  },
+  {
+    "id": 14,
+    "name": "Алтайский государственный университет",
+    "status": "missing",
+    "tried": [
+      "https://asu.ru : Python: HTTP Error 429: Too Many Requests; Windows: ], WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponseEx"
+    ],
+    "officialPage": "https://www.asu.ru/structure/upravlenie_uni/press_center/"
+  },
+  {
+    "id": 10,
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "status": "missing",
+    "tried": [
+      "https://mrsu.ru/upload/iblock/fa0/alu_logo_ru.svg : SVG requires cairosvg; image not converted",
+      "https://mrsu.ru/upload/iblock/e79/logoTIC4.svg : SVG requires cairosvg; image not converted",
+      "https://mrsu.ru/upload/iblock/d47/oq1tqupsny5t7lch4eyvdir4ifpaeiv7/Nauka_logo_goriz.svg : SVG requires cairosvg; image not converted",
+      "https://mrsu.ru/upload/iblock/788/logoRusEdu.svg : SVG requires cairosvg; image not converted",
+      "https://mrsu.ru/upload/iblock/5fa/Niks_logo.svg : SVG requires cairosvg; image not converted",
+      "https://mrsu.ru/upload/iblock/3e2/logoMinobrnauki.svg : SVG requires cairosvg; image not converted",
+      "https://mrsu.ru/upload/iblock/111/logoGosuslugi.svg : SVG requires cairosvg; image not converted",
+      "https://mrsu.ru/upload/iblock/012/tp04adma9rj2kfpwp3o193bkbeqea4pa/logo_stipendiat.svg : SVG requires cairosvg; image not converted"
+    ],
+    "officialPage": "https://mrsu.ru"
+  },
+  {
+    "id": 20,
+    "name": "Чувашский государственный университет",
+    "status": "missing",
+    "tried": [
+      "https://www.chuvsu.ru/wp-content/themes/SiteOnWpTEAM/img/logo.gif : image size outside limits"
+    ],
+    "officialPage": "https://chuvsu.ru"
+  },
+  {
+    "id": 28,
+    "name": "Южно-Китайский технологический университет (South China University of Technology)",
+    "status": "new candidate",
+    "tried": [],
+    "source": "https://www.scut.edu.cn/_upload/article/images/16/02/3166fd1b4c8cb0148ec56c04f071/8ab1bcf6-62d8-47c0-bff4-0ce88872dbd7.jpg",
+    "sourcePage": "https://www.scut.edu.cn/new/9017/list.htm",
+    "method": "official school insignia"
+  },
+  {
+    "id": 32,
+    "name": "Ланьчжоуский университет (Lanzhou University)",
+    "status": "missing",
+    "tried": [
+      "https://www.lzu.edu.cn : Python: HTTP Error 412: Precondition Failed; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponseEx"
+    ],
+    "officialPage": "https://www.lzu.edu.cn"
+  },
+  {
+    "id": 31,
+    "name": "Северо-Западный университет политических наук и права",
+    "status": "missing",
+    "tried": [
+      "https://www.nwupl.edu.cn/images/logo.png : image size outside limits"
+    ],
+    "officialPage": "https://www.nwupl.edu.cn"
+  },
+  {
+    "id": 19,
+    "name": "Калмыцкий государственный университет",
+    "status": "missing",
+    "tried": [
+      "https://kalmsu.ru : Python: <urlopen error timed out>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponseException,Mi"
+    ],
+    "officialPage": "https://kalmsu.ru"
+  },
+  {
+    "id": 34,
+    "name": "Даляньский университет иностранных языков (Dalian University of Foreign Languages)",
+    "status": "missing",
+    "tried": [
+      "https://www.dlufl.edu.cn : Python: <urlopen error [Errno 11002] getaddrinfo failed>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdlet"
+    ],
+    "officialPage": "https://www.dlufl.edu.cn"
+  },
+  {
+    "id": 43,
+    "name": "Восточно-Ляонинский университет",
+    "status": "missing",
+    "tried": [
+      "https://www.elnu.edu.cn : Python: <urlopen error [Errno 11001] getaddrinfo failed>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdlet"
+    ],
+    "officialPage": "https://www.elnu.edu.cn"
+  },
+  {
+    "id": 39,
+    "name": "Ганьсуский университет политологии и права",
+    "status": "missing",
+    "tried": [
+      "https://www.gsupl.edu.cn : Python: <urlopen error timed out>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponseException,Mi"
+    ],
+    "officialPage": "https://www.gsupl.edu.cn"
+  },
+  {
+    "id": 45,
+    "name": "Национальный университет Ханбат",
+    "status": "missing",
+    "tried": [],
+    "officialPage": "https://www.hanbat.ac.kr"
+  },
+  {
+    "id": 44,
+    "name": "Кашгарский университет",
+    "status": "missing",
+    "tried": [
+      "https://www.ksu.edu.cn : Python: <urlopen error [Errno 11002] getaddrinfo failed>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdlet"
+    ],
+    "officialPage": "https://www.ksu.edu.cn"
+  },
+  {
+    "id": 46,
+    "name": "Пусанский университет иностранных исследований",
+    "status": "missing",
+    "tried": [],
+    "officialPage": "https://www.bufs.ac.kr"
+  },
+  {
+    "id": 52,
+    "name": "Минский государственный лингвистический университет",
+    "status": "missing",
+    "tried": [
+      "https://mslu.by : Python: <urlopen error [Errno 11002] getaddrinfo failed>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdlet"
+    ],
+    "officialPage": "https://mslu.by"
+  },
+  {
+    "id": 53,
+    "name": "Белорусский государственный педагогический университет им. Максима Танка",
+    "status": "missing",
+    "tried": [],
+    "officialPage": "https://bspu.by"
+  },
+  {
+    "id": 56,
+    "name": "Могилевский государственный университет им. А.А. Кулешова",
+    "status": "missing",
+    "tried": [],
+    "officialPage": "https://msu.by"
+  },
+  {
+    "id": 55,
+    "name": "Полоцкий государственный университет",
+    "status": "missing",
+    "tried": [
+      "https://www.psu.by : Python: HTTP Error 503: Service Unavailable; Windows: ], WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponse"
+    ],
+    "officialPage": "https://www.psu.by"
+  },
+  {
+    "id": 58,
+    "name": "Казахский национальный университет им. Аль-Фараби",
+    "status": "missing",
+    "tried": [
+      "https://www.kaznu.kz : Python: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has; Windows:  WebExcepti"
+    ],
+    "officialPage": "https://www.kaznu.kz"
+  },
+  {
+    "id": 60,
+    "name": "Университет Туран",
+    "status": "missing",
+    "tried": [
+      "https://turan.edu.kz : Python: HTTP Error 500: Internal Server Error; Windows: ], WebException\n    + FullyQualifiedErrorId : WebCmdletWebRespon"
+    ],
+    "officialPage": "https://turan.edu.kz"
+  },
+  {
+    "id": 59,
+    "name": "Международно-казахско-турецкий университет им. Х.А. Ясави",
+    "status": "new candidate",
+    "tried": [],
+    "source": "https://ayu.edu.kz/admin/resimler/logolar/lib_15182fed2532bf03f5b3ee9a599789f3.jpg",
+    "sourcePage": "https://ayu.edu.kz",
+    "method": "HTML logo marker (manual validation required)"
+  },
+  {
+    "id": 64,
+    "name": "Евразийский технологический университет",
+    "status": "missing",
+    "tried": [
+      "https://etu.edu.kz : Python: <urlopen error [Errno 11001] getaddrinfo failed>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdlet"
+    ],
+    "officialPage": "https://etu.edu.kz"
+  },
+  {
+    "id": 67,
+    "name": "Ташкентский государственный экономический университет",
+    "status": "missing",
+    "tried": [],
+    "officialPage": "https://tsue.uz"
+  },
+  {
+    "id": 65,
+    "name": "Международный Таразский инновационный институт им. Ш. Муртазы",
+    "status": "missing",
+    "tried": [],
+    "officialPage": "https://htu.edu.kz"
+  },
+  {
+    "id": 69,
+    "name": "Андижанский государственный педагогический институт",
+    "status": "new candidate",
+    "tried": [],
+    "source": "https://adpi.uz/uploads/img/image/logos/Ural%20State%20Pedagogical%20University.png",
+    "sourcePage": "https://adpi.uz",
+    "method": "HTML logo marker (manual validation required)"
+  },
+  {
+    "id": 72,
+    "name": "Jozef Goluchowski University of Applied Sciences",
+    "status": "missing",
+    "tried": [
+      "https://www.ansg.pl : Python: <urlopen error [Errno 11001] getaddrinfo failed>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdlet"
+    ],
+    "officialPage": "https://www.ansg.pl"
+  },
+  {
+    "id": 42,
+    "name": "Хэбэйский университет иностранных языков",
+    "status": "missing",
+    "tried": [
+      "https://www.hbwy.com.cn : Python: <urlopen error timed out>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponseException,Mi"
+    ],
+    "officialPage": "https://www.hbwy.com.cn"
+  },
+  {
+    "id": 83,
+    "name": "Евразийская ассоциация университетов",
+    "status": "missing",
+    "tried": [
+      "https://www.eau-msu.ru : Python: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismat; Windows:  WebExcepti"
+    ],
+    "officialPage": "https://www.eau-msu.ru"
+  },
+  {
+    "id": 84,
+    "name": "Евразийская ассоциация педагогических университетов",
+    "status": "missing",
+    "tried": [],
+    "officialPage": null
+  },
+  {
+    "id": 87,
+    "name": "Российский центр науки и культуры",
+    "status": "missing",
+    "tried": [
+      "https://kg.rs.gov.ru : Python: <urlopen error [Errno 11001] getaddrinfo failed>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdlet"
+    ],
+    "officialPage": "https://kg.rs.gov.ru"
+  },
+  {
+    "id": 89,
+    "name": "Ecosystem Research Network",
+    "status": "missing",
+    "tried": [],
+    "officialPage": null
+  },
+  {
+    "id": 90,
+    "name": "Всемирный форум “New Era & Epoch”",
+    "status": "missing",
+    "tried": [],
+    "officialPage": null
+  },
+  {
+    "id": 92,
+    "name": "KRJC — Кыргызско-Японский центр человеческого развития",
+    "status": "missing",
+    "tried": [
+      "https://www.krjc.kg/about/ : Python: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismat; Windows:  WebExcepti"
+    ],
+    "officialPage": "https://www.krjc.kg/about/"
+  },
+  {
+    "id": 40,
+    "name": "Лиминский профессиональный университет",
+    "status": "missing",
+    "tried": [
+      "https://www.lmu.edu.cn : Python: <urlopen error timed out>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponseException,Mi"
+    ],
+    "officialPage": "https://www.lmu.edu.cn"
+  },
+  {
+    "id": 95,
+    "name": "Фонд Русский мир",
+    "status": "missing",
+    "tried": [],
+    "officialPage": "https://russkiymir.ru"
+  },
+  {
+    "id": 75,
+    "name": "Сельчукский университет",
+    "status": "new candidate",
+    "tried": [],
+    "source": "https://webadmin.selcuk.edu.tr/uploads/Contents/kurumsal-iletisim/Menu/4/radyo_logo_27072026120456.jpeg",
+    "sourcePage": "https://www.selcuk.edu.tr",
+    "method": "HTML logo marker (manual validation required)"
+  },
+  {
+    "id": 70,
+    "name": "Бакинский государственный университет",
+    "status": "missing",
+    "tried": [
+      "https://bsu.edu.az : Python: <urlopen error timed out>; Windows:  WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponseException,Mi"
+    ],
+    "officialPage": "https://bsu.edu.az"
+  }
+]

@@ -12,7 +12,7 @@ type Props = { params: Promise<{slug:string}> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const p = await getProgramBySlug(slug);
-  return { title: p ? `${p.title} — ${p.level} | БГУ` : "Программа не найдена | БГУ" };
+  return { title: p ? `${p.title} — ${p.level} ` : "Программа не найдена" };
 }
 export default async function ProgramPage({ params }: Props) {
   const { slug } = await params;

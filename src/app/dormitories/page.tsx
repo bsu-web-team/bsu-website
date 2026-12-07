@@ -7,5 +7,5 @@ import Footer from "@/components/layout/Footer";
 import PublicResourcePage from "@/components/pages/PublicResourcePage";
 export const metadata: Metadata = {title:"Общежития",description:"Наличие мест, условия проживания и порядок заселения уточняйте в университете."};
 export default function Page(){return <div className="min-h-screen bg-[#f5f7fa] text-slate-900"><Header/>
-<InteriorNav route="/dormitories"/>
+<InteriorNav route="/dormitories" showBreadcrumb={false}/>
 <PublicResourcePage route="dormitories"/><IntegratedSectionContent section="dormitories" compact/><Footer/></div>;}

@@ -18,3 +18,135 @@
 .bsu-logo-fallback{font-size:13px;font-weight:650;line-height:1.35;text-align:center;color:#204774;overflow-wrap:anywhere;padding:8px}
 @media(max-width:740px){.bsu-partners .bsu-partner-infinite .bsu-partner-card{flex-basis:142px;height:86px;min-height:86px}.bsu-partners .bsu-partner-rail{gap:20px}}
 @media(prefers-reduced-motion:reduce){.bsu-logo-slot:hover{transform:none}}
+
+/* BSU PARTNER LOGO NORMALIZATION START */
+/* Uniform presentation; original logo proportions are preserved. */
+.bsu-partners .bsu-partner-infinite .bsu-partner-card {
+  flex: 0 0 200px;
+  width: 200px;
+  height: 130px;
+  min-height: 130px;
+  padding: 12px 15px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.bsu-partners .bsu-logo-slot {
+  width: 170px;
+  height: 90px;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bsu-partners .bsu-logo-slot img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  mix-blend-mode: normal;
+  flex-shrink: 1;
+}
+.bsu-partners .bsu-logo-fallback {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-width: 170px;
+  max-height: 90px;
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: center;
+}
+@media (max-width: 740px) {
+  .bsu-partners .bsu-partner-infinite .bsu-partner-card {
+    flex-basis: 155px;
+    width: 155px;
+    height: 105px;
+    min-height: 105px;
+    padding: 9px;
+  }
+  .bsu-partners .bsu-logo-slot {
+    width: 137px;
+    height: 80px;
+  }
+  .bsu-partners .bsu-logo-fallback {
+    max-width: 137px;
+    max-height: 80px;
+    font-size: 11px;
+  }
+}
+/* BSU PARTNER LOGO NORMALIZATION END */
+
+/* BSU PARTNERS VISIBILITY FIX BEGIN */
+.bsu-partners .bsu-partner-infinite .bsu-partner-card {
+  flex: 0 0 210px;
+  height: 128px;
+  min-height: 128px;
+  padding: 6px;
+  overflow: visible;
+}
+.bsu-partners .bsu-logo-slot {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bsu-partners .bsu-logo-slot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: normal; /* multiply washed out light / transparent marks */
+  filter: none;
+}
+.bsu-partners .bsu-logo-fallback {
+  font-size: 13px;
+  color: #204774;
+  font-weight: 700;
+  max-width: 180px;
+}
+@media (max-width: 740px) {
+  .bsu-partners .bsu-partner-infinite .bsu-partner-card {
+    flex-basis: 150px;
+    height: 100px;
+    min-height: 100px;
+  }
+}
+/* BSU PARTNERS VISIBILITY FIX END */
+
+/* Clear typography in place of damaged EAGI (#57) raster emblem. Not an official logo. */
+.bsu-partners .bsu-partner-logo57-text{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:4px 8px;text-align:center;transform:none;overflow:hidden}
+.bsu-partner-logo57-mark{font-size:clamp(22px,2vw,30px);line-height:1;font-weight:850;letter-spacing:.08em;color:#125b9c}
+.bsu-partner-logo57-name{font-size:11px;line-height:1.22;font-weight:700;color:#1f466b;max-width:175px}
+@media(max-width:740px){.bsu-partner-logo57-mark{font-size:22px}.bsu-partner-logo57-name{font-size:9px}}
+
+
+/* BSU partners final audit: identical footprint, readable official-name fallback.
+   Do not recolor authentic partner artwork or apply mix-blend-mode:multiply. */
+.bsu-partners .bsu-logo-slot {
+  width:100%;height:100%;min-width:0;min-height:0;
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;box-sizing:border-box;
+}
+.bsu-partners .bsu-logo-slot img {
+  width:100%;height:100%;max-height:100%;max-width:100%;
+  object-fit:contain;object-position:center;mix-blend-mode:normal!important;
+  filter:none!important;
+}
+.bsu-partners .bsu-logo-needs-source {
+  border:1px solid #dce5ef;border-radius:10px;background:#f7faff;
+  padding:10px;box-sizing:border-box;
+}
+.bsu-partners .bsu-logo-needs-source .bsu-logo-fallback {
+  display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;
+  overflow:hidden;text-align:center;color:#173b63;
+  font-size:clamp(11px,1vw,13px);line-height:1.35;font-weight:700;
+  max-width:100%;overflow-wrap:anywhere;
+}

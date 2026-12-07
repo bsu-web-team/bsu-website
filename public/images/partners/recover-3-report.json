@@ -1,0 +1,26 @@
+[
+  {
+    "id": 9,
+    "name": "РГГУ",
+    "source": "https://rsuh.ru/bitrix/templates/rggu_new_testing/images/newlogo.svg",
+    "sourcePage": "https://www.rsuh.ru/upload/press/brandbook/brandbook_full.pdf",
+    "status": "new candidate (unverified)",
+    "bytes": 34424
+  },
+  {
+    "id": 20,
+    "name": "Чувашский государственный университет",
+    "source": "https://www.chuvsu.ru/wp-content/themes/SiteOnWpTEAM/img/logo.gif",
+    "sourcePage": "https://www.chuvsu.ru/",
+    "status": "new candidate (unverified)",
+    "bytes": 8840
+  },
+  {
+    "id": 31,
+    "name": "Северо-Западный университет политических наук и права",
+    "source": "https://www.nwupl.edu.cn/images/logo.png",
+    "sourcePage": "https://www.nwupl.edu.cn/info/iList.jsp?cat_id=11499",
+    "status": "new candidate (unverified)",
+    "bytes": 11012
+  }
+]

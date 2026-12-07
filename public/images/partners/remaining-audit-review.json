@@ -1,0 +1,210 @@
+[
+  {
+    "id": 12,
+    "name": "Чеченский государственный университет",
+    "officialPage": "https://chesu.ru/",
+    "status": "no likely header logo found",
+    "previews": []
+  },
+  {
+    "id": 15,
+    "name": "Кубанский государственный университет",
+    "officialPage": "https://www.kubsu.ru/",
+    "status": "no likely header logo found",
+    "previews": []
+  },
+  {
+    "id": 17,
+    "name": "Сибирский федеральный университет",
+    "officialPage": "https://www.sfu-kras.ru/",
+    "status": "found URLs but download/convert failed",
+    "previews": [],
+    "failedAssets": [
+      {
+        "url": "https://www.sfu-kras.ru/sites/all/themes/sfu2016/img/svg/main-logo-mobile.svg?v=1",
+        "error": "SVG: install cairosvg or review SVG source"
+      },
+      {
+        "url": "https://www.sfu-kras.ru/sites/all/themes/sfu2016/img/svg/main-logo-short.svg?v=1",
+        "error": "SVG: install cairosvg or review SVG source"
+      },
+      {
+        "url": "https://www.sfu-kras.ru/sites/all/themes/sfu2016/img/svg/main-logo.svg?v=1",
+        "error": "SVG: install cairosvg or review SVG source"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Алтайский государственный университет",
+    "officialPage": "https://www.asu.ru/",
+    "status": "no likely header logo found",
+    "previews": []
+  },
+  {
+    "id": 19,
+    "name": "Калмыцкий государственный университет",
+    "officialPage": "https://kalmsu.ru/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "id": 34,
+    "name": "Даляньский университет иностранных языков",
+    "officialPage": "https://www.dlufl.edu.cn/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  {
+    "id": 43,
+    "name": "Восточно-Ляонинский университет",
+    "officialPage": "https://www.elnu.edu.cn/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "id": 39,
+    "name": "Ганьсуский университет политологии и права",
+    "officialPage": "https://www.gsupl.edu.cn/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "id": 44,
+    "name": "Кашгарский университет",
+    "officialPage": "https://www.ksu.edu.cn/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  {
+    "id": 52,
+    "name": "Белорусский государственный университет иностранных языков",
+    "officialPage": "https://www.mslu.by/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  {
+    "id": 55,
+    "name": "Полоцкий государственный университет",
+    "officialPage": "https://www.psu.by/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+    "id": 56,
+    "name": "Могилёвский государственный университет им. Кулешова",
+    "officialPage": "https://msu.by/",
+    "status": "PREVIEW ONLY — review identity",
+    "previews": [
+      {
+        "file": "remaining-review-assets/56-1.review.webp",
+        "url": "https://msu.by/images/univer/about/logo_dark.png",
+        "hint": "    "
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Евразийский технологический университет",
+    "officialPage": "https://etu.edu.kz/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "id": 65,
+    "name": "Международный Таразский инновационный институт",
+    "officialPage": "https://htu.edu.kz/",
+    "status": "no likely header logo found",
+    "previews": []
+  },
+  {
+    "id": 72,
+    "name": "Jozef Goluchowski University of Applied Sciences",
+    "officialPage": "https://www.ansg.pl/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "id": 42,
+    "name": "Хэбэйский университет иностранных языков",
+    "officialPage": "https://www.hbwy.com.cn/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "id": 83,
+    "name": "Евразийская ассоциация университетов",
+    "officialPage": "https://www.eau-msu.ru/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "PowerShell download failed: Invoke-WebRequest : ������� ᮥ������� ������: �� 㤠���� ��⠭����� �����⥫�� �⭮襭�� ��� ���饭���� ������ SSL/TLS.\r\n��ப�:1 ����:72\r\n+ ... "
+  },
+  {
+    "id": 87,
+    "name": "Российский центр науки и культуры",
+    "officialPage": "https://kg.rs.gov.ru/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "id": 92,
+    "name": "Кыргызско-Японский центр человеческого развития",
+    "officialPage": "https://krjc.kg/",
+    "status": "found URLs but download/convert failed",
+    "previews": [],
+    "failedAssets": [
+      {
+        "url": "https://krjc.kg/_nuxt/img/40142e2.svg",
+        "error": "SVG: install cairosvg or review SVG source"
+      },
+      {
+        "url": "https://krjc.kg/_nuxt/img/fdee4b3.svg",
+        "error": "SVG: install cairosvg or review SVG source"
+      },
+      {
+        "url": "https://krjc.kg/_nuxt/img/7d43087.svg",
+        "error": "SVG: install cairosvg or review SVG source"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Лиминский профессиональный университет",
+    "officialPage": "https://www.lmu.edu.cn/",
+    "status": "manual search needed",
+    "previews": [],
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "id": 84,
+    "name": "Евразийская ассоциация педагогических университетов",
+    "officialPage": null,
+    "status": "manual search needed",
+    "previews": []
+  },
+  {
+    "id": 89,
+    "name": "Ecosystem Research Network",
+    "officialPage": null,
+    "status": "manual search needed",
+    "previews": []
+  },
+  {
+    "id": 90,
+    "name": "Всемирный форум New Era & Epoch",
+    "officialPage": null,
+    "status": "manual search needed",
+    "previews": []
+  }
+]

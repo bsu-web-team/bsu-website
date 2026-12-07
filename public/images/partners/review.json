@@ -1,0 +1,886 @@
+﻿[
+  {
+    "id": 4,
+    "name": "Российский университет дружбы народов им. Патриса Лумумбы",
+    "status": "missing",
+    "errors": [],
+    "checked_v3": true
+  },
+  {
+    "id": 5,
+    "name": "Уральский федеральный университет имени первого Президента России",
+    "status": "missing",
+    "errors": [],
+    "checked_v3": true
+  },
+  {
+    "id": 6,
+    "name": "Башкирский государственный педагогический университет им. М. Акмуллы",
+    "status": "missing",
+    "errors": [
+      "Q4080166: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Российский экономический университет им. Г.В. Плеханова",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Санкт-Петербургский государственный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Российский государственный гуманитарный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Воронежский государственный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Омский государственный педагогический университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Алтайский государственный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Кубанский государственный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Челябинский государственный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Сибирский федеральный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Уральский государственный экономический университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Калмыцкий государственный университет",
+    "status": "missing",
+    "errors": [
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Чувашский государственный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Пекинский университет (Beijing University)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Народный университет КНР (Renmin University of China)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Пекинский университет иностранных языков (Beijing Foreign Studies University)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Китайский университет национальностей (Minzu University of China)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Пекинский педагогический университет (Beijing Normal University)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Университет Тунцзи (Tongji University)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Юго-Восточный университет (Southeast University)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Южно-Китайский технологический университет (South China University of Technology)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "South China Normal University (Южно-Китайский педагогический университет)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Хэнаньский университет (Henan University)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Северо-Западный университет политических наук и права",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Ланьчжоуский университет (Lanzhou University)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Гуанчжоуский университет (Guangzhou University)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Даляньский университет иностранных языков (Dalian University of Foreign Languages)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Сианьский университет иностранных языков (Xi’an International Studies University)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Сианьский институт искусств и науки",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Синьцзянский университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Шэньсийский педагогический университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Ганьсуский университет политологии и права",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Лиминский профессиональный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Хэбэйский университет иностранных языков",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Восточно-Ляонинский университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Кашгарский университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Национальный университет Ханбат",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Пусанский университет иностранных исследований",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Канвонский национальный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Университет Цукуба",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Университет Вакаяма",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Университет Сикоку",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Хоккайдский педагогический университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Минский государственный лингвистический университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Белорусский государственный педагогический университет им. Максима Танка",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Институт бизнеса Белорусского государственного университета",
+    "status": "missing",
+    "errors": [
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Полоцкий государственный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Могилевский государственный университет им. А.А. Кулешова",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Евразийский гуманитарный институт",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Казахский национальный университет им. Аль-Фараби",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Международно-казахско-турецкий университет им. Х.А. Ясави",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Университет Туран",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Кызылординский университет им. Коркыт Ата",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Карагандинский университет им. Е.А. Букетова",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Казахский национальный педагогический университет им. Абая",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Евразийский технологический университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Международный Таразский инновационный институт им. Ш. Муртазы",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Ташкентский государственный университет востоковедения",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Ташкентский государственный экономический университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Ургенчский государственный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Андижанский государственный педагогический институт",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Бакинский государственный университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Университет бизнеса и общества Людвигсхафена",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Jozef Goluchowski University of Applied Sciences",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Firat University",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Университет Киркларели",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Сельчукский университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Университет Хаджеттепе",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Анкарский университет",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Cyprus Aydin University",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Assumption University of Thailand",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Международный университет Даффодил",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Евразийская ассоциация университетов",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Евразийская ассоциация педагогических университетов",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Межпарламентская ассамблея СНГ",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too many requests (f061ab2)"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Россотрудничество",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too many requests (f061ab2)",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Российский центр науки и культуры",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Erasmus+ (ЕС)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Ecosystem Research Network",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Всемирный форум “New Era & Epoch”",
+    "status": "missing",
+    "errors": [
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "DAAD (Германия)",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "KRJC — Кыргызско-Японский центр человеческого развития",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "KOICA — Корейское агентство международного сотрудничества",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "JASSO- японская организация поддержки иностранных студентов",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Фонд Русский мир",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too many requests (f061ab2)",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "JICA — Японское агентство международного сотрудничества",
+    "status": "missing",
+    "errors": [
+      "ru: HTTP Error 429: Too Many Requests",
+      "en: HTTP Error 429: Too Many Requests",
+      "zh-CN: HTTP Error 429: Too Many Requests"
+    ]
+  }
+]

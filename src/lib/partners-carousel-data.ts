@@ -174,7 +174,7 @@ export const partnerItems = [
     "id": 21,
     "group": "university",
     "names": {
-      "ru": "Пекинский университет (Beijing University)",
+      "ru": "Пекинский университет (Peking University)",
       "ky": "Пекин университети",
       "en": "Peking University",
       "zh-CN": "北京大学"
@@ -874,7 +874,7 @@ export const partnerItems = [
     "id": 94,
     "group": "organization",
     "names": {
-      "ru": "JASSO- японская организация поддержки иностранных студентов",
+      "ru": "JASSO — японская организация поддержки иностранных студентов",
       "ky": "JASSO - Жапон эл аралык студенттерди колдоо уюму",
       "en": "JASSO - Japanese International Student Support Organization",
       "zh-CN": "JASSO——日本国际学生支持组织"

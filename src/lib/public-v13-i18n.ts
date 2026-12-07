@@ -43,10 +43,10 @@ const labels: Record<string, [string, string, string]> = {
   "О кафедре": ["Кафедра жөнүндө", "About the department", "系部简介"],
   "Кафедра входит в структуру факультета. Описание деятельности, история кафедры и направления исследований будут размещены после подтверждения университетом.": ["Кафедра факультеттин түзүмүнө кирет. Ишмердүүлүгү, тарыхы жана изилдөө багыттары университет ырастагандан кийин жарыяланат.", "The department is part of its faculty. Its activities, history and research areas will be published after university verification.", "该系隶属于学院。活动介绍、历史及研究方向将在大学核实后发布。"],
   "Сотрудники и программы": ["Кызматкерлер жана программалар", "Staff and programs", "教职员工与专业"],
-  "Список преподавателей, заведующий кафедрой, учебные программы и документы пока уточняются. Backend-команда сможет предоставлять эти сведения через API.": ["Окутуучулардын тизмеси, кафедра башчысы, окуу программалары жана документтер такталууда. Кийин бул маалымат API аркылуу берилет.", "Teaching staff, department leadership, academic programs and documents are being verified. These details will later be available through the API.", "教师名单、系主任、专业及相关文件仍在核实，今后将通过 API 提供。"],
+  "Сведения о преподавателях, учебных программах и документах уточняются.": ["Окутуучулар, окуу программалары жана документтер тууралуу маалымат такталууда.", "Information about teaching staff, academic programs and documents is being confirmed.", "教师、专业及相关文件的信息正在核实。"],
   "Ко всем кафедрам": ["Бардык кафедраларга кайтуу", "Back to departments", "返回系部列表"],
   "Источник на сайте БГУ": ["БМУ сайтындагы булак", "Source on BSU website", "大学官网原始来源"],
-  "Информация требует проверки на актуальность перед официальной публикацией.": ["Расмий жарыялоодон мурун маалыматтын актуалдуулугун текшерүү керек.", "Information must be verified before official publication.", "正式发布前须核实信息是否最新。"],
+  "Актуальную информацию уточняйте на факультете.": ["Актуалдуу маалыматты факультеттен тактаңыз.", "Contact the faculty for current information.", "请向学院确认最新信息。"],
 };
 
 export function publicV13Text(value: string, locale: Locale): string {

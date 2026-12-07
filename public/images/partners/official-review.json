@@ -1,0 +1,587 @@
+﻿[
+  {
+    "id": 4,
+    "name": "Российский университет дружбы народов им. Патриса Лумумбы",
+    "status": "missing",
+    "source": "https://rudn.ru",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 5,
+    "name": "Уральский федеральный университет имени первого Президента России",
+    "status": "review",
+    "source": "https://urfu.ru/fileadmin/hosting/main_logo_new_ru.svg"
+  },
+  {
+    "id": 6,
+    "name": "Башкирский государственный педагогический университет им. М. Акмуллы",
+    "status": "review",
+    "source": "https://bspu.ru/assets/images/home-new/mp_logo_black.png"
+  },
+  {
+    "id": 7,
+    "name": "Российский экономический университет им. Г.В. Плеханова",
+    "status": "review",
+    "source": "https://www.rea.ru/storage/image/57/57bfea0eb3b205406e229136eb0a9b1e.png"
+  },
+  {
+    "id": 8,
+    "name": "Санкт-Петербургский государственный университет",
+    "status": "review",
+    "source": "https://spbu.ru/themes/spbgu/markup/dist/img/logo-big.svg"
+  },
+  {
+    "id": 9,
+    "name": "Российский государственный гуманитарный университет",
+    "status": "missing",
+    "source": "https://rsuh.ru",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "id": 10,
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "status": "missing",
+    "source": "https://mrsu.ru",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "id": 11,
+    "name": "Воронежский государственный университет",
+    "status": "review",
+    "source": "https://www.vsu.ru/images/vsu_logo.png"
+  },
+  {
+    "id": 12,
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "status": "missing",
+    "source": "https://chesu.ru",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 13,
+    "name": "Омский государственный педагогический университет",
+    "status": "review",
+    "source": "https://omgpu.ru/themes/omgpu3/images/mpros-logo.png"
+  },
+  {
+    "id": 14,
+    "name": "Алтайский государственный университет",
+    "status": "missing",
+    "source": "https://asu.ru",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 15,
+    "name": "Кубанский государственный университет",
+    "status": "missing",
+    "source": "https://kubsu.ru",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+  },
+  {
+    "id": 16,
+    "name": "Челябинский государственный университет",
+    "status": "review",
+    "source": "https://www.csu.ru:443/upload/constructor/077/7qwwjj6etfbvfmx89kgodavnl7rjthcx.svg"
+  },
+  {
+    "id": 17,
+    "name": "Сибирский федеральный университет",
+    "status": "missing",
+    "source": "https://sfu-kras.ru",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "id": 18,
+    "name": "Уральский государственный экономический университет",
+    "status": "review",
+    "source": "https://www.usue.ru/public/img/logo2025.svg?v=2"
+  },
+  {
+    "id": 19,
+    "name": "Калмыцкий государственный университет",
+    "status": "missing",
+    "source": "https://kalmsu.ru",
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "id": 20,
+    "name": "Чувашский государственный университет",
+    "status": "missing",
+    "source": "https://chuvsu.ru",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "id": 21,
+    "name": "Пекинский университет (Beijing University)",
+    "status": "missing",
+    "source": "https://www.pku.edu.cn",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 22,
+    "name": "Народный университет КНР (Renmin University of China)",
+    "status": "review",
+    "source": "https://www.ruc.edu.cn/template/1/out/imgs/red-logo1.png"
+  },
+  {
+    "id": 23,
+    "name": "Пекинский университет иностранных языков (Beijing Foreign Studies University)",
+    "status": "review",
+    "source": "https://www.bfsu.edu.cn/images/logo.png"
+  },
+  {
+    "id": 24,
+    "name": "Китайский университет национальностей (Minzu University of China)",
+    "status": "review",
+    "source": "https://www.muc.edu.cn/images/logo.png"
+  },
+  {
+    "id": 25,
+    "name": "Пекинский педагогический университет (Beijing Normal University)",
+    "status": "review",
+    "source": "https://www.bnu.edu.cn/images/logo1.png"
+  },
+  {
+    "id": 26,
+    "name": "Университет Тунцзи (Tongji University)",
+    "status": "review",
+    "source": "https://www.tongji.edu.cn/images/logo.png"
+  },
+  {
+    "id": 27,
+    "name": "Юго-Восточный университет (Southeast University)",
+    "status": "review",
+    "source": "https://www.seu.edu.cn/_upload/tpl/0b/59/2905/template2905/images/mlogo.png"
+  },
+  {
+    "id": 28,
+    "name": "Южно-Китайский технологический университет (South China University of Technology)",
+    "status": "missing",
+    "source": "https://www.scut.edu.cn",
+    "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+    "id": 29,
+    "name": "South China Normal University (Южно-Китайский педагогический университет)",
+    "status": "review",
+    "source": "https://statics.scnu.edu.cn/statics/css/scnuportal/contentlogo.png"
+  },
+  {
+    "id": 30,
+    "name": "Хэнаньский университет (Henan University)",
+    "status": "review",
+    "source": "https://www.henu.edu.cn/images/logo.png"
+  },
+  {
+    "id": 31,
+    "name": "Северо-Западный университет политических наук и права",
+    "status": "missing",
+    "source": "https://www.nwupl.edu.cn",
+    "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)>"
+  },
+  {
+    "id": 32,
+    "name": "Ланьчжоуский университет (Lanzhou University)",
+    "status": "missing",
+    "source": "https://www.lzu.edu.cn",
+    "error": "HTTP Error 412: Precondition Failed"
+  },
+  {
+    "id": 33,
+    "name": "Гуанчжоуский университет (Guangzhou University)",
+    "status": "review",
+    "source": "https://www.gzhu.edu.cn/images/logo.png"
+  },
+  {
+    "id": 34,
+    "name": "Даляньский университет иностранных языков (Dalian University of Foreign Languages)",
+    "status": "missing",
+    "source": "https://www.dlufl.edu.cn",
+    "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  {
+    "id": 35,
+    "name": "Сианьский университет иностранных языков (Xi’an International Studies University)",
+    "status": "review",
+    "source": "https://www.xisu.edu.cn/images/logoxw.png"
+  },
+  {
+    "id": 36,
+    "name": "Сианьский институт искусств и науки",
+    "status": "review",
+    "source": "https://www.xawl.edu.cn/image/logo.png"
+  },
+  {
+    "id": 37,
+    "name": "Синьцзянский университет",
+    "status": "review",
+    "source": "https://www.xju.edu.cn/images/logo20240718.png"
+  },
+  {
+    "id": 38,
+    "name": "Шэньсийский педагогический университет",
+    "status": "review",
+    "source": "https://www.snnu.edu.cn/images/logo.png"
+  },
+  {
+    "id": 39,
+    "name": "Ганьсуский университет политологии и права",
+    "status": "missing",
+    "source": "https://www.gsupl.edu.cn",
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "id": 40,
+    "name": "Лиминский профессиональный университет",
+    "status": "missing",
+    "source": "https://www.lmu.edu.cn",
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "id": 42,
+    "name": "Хэбэйский университет иностранных языков",
+    "status": "missing",
+    "source": "https://www.hbwy.com.cn",
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "id": 43,
+    "name": "Восточно-Ляонинский университет",
+    "status": "missing",
+    "source": "https://www.elnu.edu.cn",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "id": 44,
+    "name": "Кашгарский университет",
+    "status": "missing",
+    "source": "https://www.ksu.edu.cn",
+    "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  {
+    "id": 45,
+    "name": "Национальный университет Ханбат",
+    "status": "missing",
+    "source": "https://www.hanbat.ac.kr",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 46,
+    "name": "Пусанский университет иностранных исследований",
+    "status": "missing",
+    "source": "https://www.bufs.ac.kr",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 47,
+    "name": "Канвонский национальный университет",
+    "status": "review",
+    "source": "https://www.kangwon.ac.kr/assets/ko/images/logos/logo-color.webp"
+  },
+  {
+    "id": 48,
+    "name": "Университет Цукуба",
+    "status": "review",
+    "source": "https://www.tsukuba.ac.jp/assets/img/common/logo-sp.svg"
+  },
+  {
+    "id": 49,
+    "name": "Университет Вакаяма",
+    "status": "review",
+    "source": "https://www.wakayama-u.ac.jp/_themes/site/wakayama-u/tmpl-img/logo_pc.svg"
+  },
+  {
+    "id": 50,
+    "name": "Университет Сикоку",
+    "status": "review",
+    "source": "https://www.shikoku-u.ac.jp/development/img/common/logo.svg"
+  },
+  {
+    "id": 51,
+    "name": "Хоккайдский педагогический университет",
+    "status": "review",
+    "source": "https://www.hokkyodai.ac.jp/common/common_images/logo.png"
+  },
+  {
+    "id": 52,
+    "name": "Минский государственный лингвистический университет",
+    "status": "missing",
+    "source": "https://mslu.by",
+    "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+  },
+  {
+    "id": 53,
+    "name": "Белорусский государственный педагогический университет им. Максима Танка",
+    "status": "missing",
+    "source": "https://bspu.by",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 54,
+    "name": "Институт бизнеса Белорусского государственного университета",
+    "status": "review",
+    "source": "https://sb.bsu.by/Content/IB/logo/blue-ru.svg"
+  },
+  {
+    "id": 55,
+    "name": "Полоцкий государственный университет",
+    "status": "missing",
+    "source": "https://www.psu.by",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "id": 56,
+    "name": "Могилевский государственный университет им. А.А. Кулешова",
+    "status": "missing",
+    "source": "https://msu.by",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 57,
+    "name": "Евразийский гуманитарный институт",
+    "status": "review",
+    "source": "https://egi.edu.kz/storage/2025/09/logo-1-1-50x36.png"
+  },
+  {
+    "id": 58,
+    "name": "Казахский национальный университет им. Аль-Фараби",
+    "status": "missing",
+    "source": "https://www.kaznu.kz",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>"
+  },
+  {
+    "id": 59,
+    "name": "Международно-казахско-турецкий университет им. Х.А. Ясави",
+    "status": "missing",
+    "source": "https://ayu.edu.kz",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "id": 60,
+    "name": "Университет Туран",
+    "status": "missing",
+    "source": "https://turan.edu.kz",
+    "error": "HTTP Error 500: Internal Server Error"
+  },
+  {
+    "id": 61,
+    "name": "Кызылординский университет им. Коркыт Ата",
+    "status": "review",
+    "source": "https://korkyt.edu.kz/assets/front/images/logo2-new.png"
+  },
+  {
+    "id": 62,
+    "name": "Карагандинский университет им. Е.А. Букетова",
+    "status": "review",
+    "source": "https://buketov.edu.kz/img/logo.png"
+  },
+  {
+    "id": 63,
+    "name": "Казахский национальный педагогический университет им. Абая",
+    "status": "review",
+    "source": "https://abai.university/_nuxt/logo-kk.ByLSD4d9.svg"
+  },
+  {
+    "id": 64,
+    "name": "Евразийский технологический университет",
+    "status": "missing",
+    "source": "https://etu.edu.kz",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "id": 65,
+    "name": "Международный Таразский инновационный институт им. Ш. Муртазы",
+    "status": "missing",
+    "source": "https://htu.edu.kz",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 66,
+    "name": "Ташкентский государственный университет востоковедения",
+    "status": "review",
+    "source": "https://tsuos.uz/wp-content/uploads/2016/11/OAK-logo.png",
+    "error": "too small"
+  },
+  {
+    "id": 67,
+    "name": "Ташкентский государственный экономический университет",
+    "status": "missing",
+    "source": "https://tsue.uz",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 68,
+    "name": "Ургенчский государственный университет",
+    "status": "review",
+    "source": "https://urdu.uz/martxa/martxa/assets/images/logoursu.png"
+  },
+  {
+    "id": 69,
+    "name": "Андижанский государственный педагогический институт",
+    "status": "missing",
+    "source": "https://adpi.uz",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 70,
+    "name": "Бакинский государственный университет",
+    "status": "missing",
+    "source": "https://bsu.edu.az",
+    "error": "<urlopen error timed out>"
+  },
+  {
+    "id": 71,
+    "name": "Университет бизнеса и общества Людвигсхафена",
+    "status": "review",
+    "source": "https://www.hwg-lu.de/_assets/87d6bb40e8845f2516e5a5940c2293da/Images/logo_hsl_claim.png"
+  },
+  {
+    "id": 72,
+    "name": "Jozef Goluchowski University of Applied Sciences",
+    "status": "missing",
+    "source": "https://www.ansg.pl",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "id": 73,
+    "name": "Firat University",
+    "status": "review",
+    "source": "https://www.firat.edu.tr/front/images/logo_orj.png"
+  },
+  {
+    "id": 74,
+    "name": "Университет Киркларели",
+    "status": "review",
+    "source": "https://www.klu.edu.tr/anadizin/icerikler/temalar/birimler/rektorluk_yeni/img/logo.png"
+  },
+  {
+    "id": 75,
+    "name": "Сельчукский университет",
+    "status": "missing",
+    "source": "https://www.selcuk.edu.tr",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+  },
+  {
+    "id": 76,
+    "name": "Университет Хаджеттепе",
+    "status": "review",
+    "source": "https://www.hacettepe.edu.tr/images/logo_tau.png"
+  },
+  {
+    "id": 77,
+    "name": "Анкарский университет",
+    "status": "missing",
+    "source": "https://www.ankara.edu.tr",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 78,
+    "name": "Cyprus Aydin University",
+    "status": "review",
+    "source": "https://cau.edu.tr/wp-content/uploads/2024/06/yok-logo.png",
+    "error": "response too large"
+  },
+  {
+    "id": 79,
+    "name": "Assumption University of Thailand",
+    "status": "review",
+    "source": "https://www.au.edu/wp-content/uploads/2026/07/logo-125year.png"
+  },
+  {
+    "id": 80,
+    "name": "Международный университет Даффодил",
+    "status": "review",
+    "source": "https://daffodilvarsity.edu.bd/images/logo/logo-2.png"
+  },
+  {
+    "id": 83,
+    "name": "Евразийская ассоциация университетов",
+    "status": "missing",
+    "source": "https://www.eau-msu.ru",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.eau-msu.ru'. (_ssl.c:1010)>"
+  },
+  {
+    "id": 84,
+    "name": "Евразийская ассоциация педагогических университетов",
+    "status": "missing",
+    "error": "No reliable domain selected"
+  },
+  {
+    "id": 85,
+    "name": "Межпарламентская ассамблея СНГ",
+    "status": "review",
+    "source": "https://iacis.ru/public/site/img/logo.svg"
+  },
+  {
+    "id": 86,
+    "name": "Россотрудничество",
+    "status": "missing",
+    "source": "https://rs.gov.ru",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+  },
+  {
+    "id": 87,
+    "name": "Российский центр науки и культуры",
+    "status": "missing",
+    "source": "https://kg.rs.gov.ru",
+    "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "id": 88,
+    "name": "Erasmus+ (ЕС)",
+    "status": "review",
+    "source": "https://erasmus-plus.ec.europa.eu/themes/contrib/oe_theme/dist/ec/images/logo/positive/logo-ec--en.svg"
+  },
+  {
+    "id": 89,
+    "name": "Ecosystem Research Network",
+    "status": "missing",
+    "error": "No reliable domain selected"
+  },
+  {
+    "id": 90,
+    "name": "Всемирный форум “New Era & Epoch”",
+    "status": "missing",
+    "error": "No reliable domain selected"
+  },
+  {
+    "id": 91,
+    "name": "DAAD (Германия)",
+    "status": "review",
+    "source": "https://www.daad.de/_nuxt/logo-small-light.BeMXrHNY.svg"
+  },
+  {
+    "id": 92,
+    "name": "KRJC — Кыргызско-Японский центр человеческого развития",
+    "status": "missing",
+    "source": "https://www.krjc.kg/about/",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.krjc.kg'. (_ssl.c:1010)>"
+  },
+  {
+    "id": 93,
+    "name": "KOICA — Корейское агентство международного сотрудничества",
+    "status": "missing",
+    "source": "https://www.koica.go.kr",
+    "error": "<urlopen error [WinError 10054] Удаленный хост принудительно разорвал существующее подключение>"
+  },
+  {
+    "id": 94,
+    "name": "JASSO- японская организация поддержки иностранных студентов",
+    "status": "missing",
+    "source": "https://www.jasso.go.jp",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  },
+  {
+    "id": 95,
+    "name": "Фонд Русский мир",
+    "status": "missing",
+    "source": "https://russkiymir.ru",
+    "error": "No explicit logo image in HTML"
+  },
+  {
+    "id": 96,
+    "name": "JICA — Японское агентство международного сотрудничества",
+    "status": "review",
+    "source": "https://www.jica.go.jp/assets/img/logo.png"
+  }
+]
