@@ -1,0 +1,596 @@
+[
+  {
+    "id": 4,
+    "name": "Российский университет дружбы народов им. Патриса Лумумбы",
+    "status": "missing",
+    "links": [
+      [
+        "Брендбук РУДН",
+        "https://www.rudn.ru/storage/media/page/025e6207-2940-4944-b001-7c4de599b56e/AS0ymnSFGQO4FB3KGs07kRTZtXCn0yPZaQbpYTSA.pdf"
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Уральский федеральный университет имени первого Президента России",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 6,
+    "name": "Башкирский государственный педагогический университет им. М. Акмуллы",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 7,
+    "name": "Российский экономический университет им. Г.В. Плеханова",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 8,
+    "name": "Санкт-Петербургский государственный университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 9,
+    "name": "Российский государственный гуманитарный университет",
+    "status": "missing",
+    "links": [
+      [
+        "Брендбук РГГУ",
+        "https://www.rsuh.ru/upload/press/brandbook/brandbook_full.pdf"
+      ],
+      [
+        "Wikidata Q2631070",
+        "https://www.wikidata.org/wiki/Q2631070"
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Мордовский государственный университет им. Н.П. Огарёва",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 11,
+    "name": "Воронежский государственный университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 12,
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 13,
+    "name": "Омский государственный педагогический университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 14,
+    "name": "Алтайский государственный университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 15,
+    "name": "Кубанский государственный университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 16,
+    "name": "Челябинский государственный университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 17,
+    "name": "Сибирский федеральный университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 18,
+    "name": "Уральский государственный экономический университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 19,
+    "name": "Калмыцкий государственный университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 20,
+    "name": "Чувашский государственный университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 21,
+    "name": "Пекинский университет (Beijing University)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 22,
+    "name": "Народный университет КНР (Renmin University of China)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 23,
+    "name": "Пекинский университет иностранных языков (Beijing Foreign Studies University)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 24,
+    "name": "Китайский университет национальностей (Minzu University of China)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 25,
+    "name": "Пекинский педагогический университет (Beijing Normal University)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 26,
+    "name": "Университет Тунцзи (Tongji University)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 27,
+    "name": "Юго-Восточный университет (Southeast University)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 28,
+    "name": "Южно-Китайский технологический университет (South China University of Technology)",
+    "status": "missing",
+    "links": [
+      [
+        "Wikidata Q835366",
+        "https://www.wikidata.org/wiki/Q835366"
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "name": "South China Normal University (Южно-Китайский педагогический университет)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 30,
+    "name": "Хэнаньский университет (Henan University)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 31,
+    "name": "Северо-Западный университет политических наук и права",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 32,
+    "name": "Ланьчжоуский университет (Lanzhou University)",
+    "status": "missing",
+    "links": [
+      [
+        "Wikidata Q4475799",
+        "https://www.wikidata.org/wiki/Q4475799"
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Гуанчжоуский университет (Guangzhou University)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 34,
+    "name": "Даляньский университет иностранных языков (Dalian University of Foreign Languages)",
+    "status": "missing",
+    "links": [
+      [
+        "Wikidata Q1027478",
+        "https://www.wikidata.org/wiki/Q1027478"
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Сианьский университет иностранных языков (Xi’an International Studies University)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 36,
+    "name": "Сианьский институт искусств и науки",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 37,
+    "name": "Синьцзянский университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 38,
+    "name": "Шэньсийский педагогический университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 39,
+    "name": "Ганьсуский университет политологии и права",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 40,
+    "name": "Лиминский профессиональный университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 42,
+    "name": "Хэбэйский университет иностранных языков",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 43,
+    "name": "Восточно-Ляонинский университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 44,
+    "name": "Кашгарский университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 45,
+    "name": "Национальный университет Ханбат",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 46,
+    "name": "Пусанский университет иностранных исследований",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 47,
+    "name": "Канвонский национальный университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 48,
+    "name": "Университет Цукуба",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 49,
+    "name": "Университет Вакаяма",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 50,
+    "name": "Университет Сикоку",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 51,
+    "name": "Хоккайдский педагогический университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 52,
+    "name": "Минский государственный лингвистический университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 53,
+    "name": "Белорусский государственный педагогический университет им. Максима Танка",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 54,
+    "name": "Институт бизнеса Белорусского государственного университета",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 55,
+    "name": "Полоцкий государственный университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 56,
+    "name": "Могилевский государственный университет им. А.А. Кулешова",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 57,
+    "name": "Евразийский гуманитарный институт",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 58,
+    "name": "Казахский национальный университет им. Аль-Фараби",
+    "status": "missing",
+    "links": [
+      [
+        "Wikidata Q427677",
+        "https://www.wikidata.org/wiki/Q427677"
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Международно-казахско-турецкий университет им. Х.А. Ясави",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 60,
+    "name": "Университет Туран",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 61,
+    "name": "Кызылординский университет им. Коркыт Ата",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 62,
+    "name": "Карагандинский университет им. Е.А. Букетова",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 63,
+    "name": "Казахский национальный педагогический университет им. Абая",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 64,
+    "name": "Евразийский технологический университет",
+    "status": "missing",
+    "links": [
+      [
+        "Wikidata Q43147299",
+        "https://www.wikidata.org/wiki/Q43147299"
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Международный Таразский инновационный институт им. Ш. Муртазы",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 66,
+    "name": "Ташкентский государственный университет востоковедения",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 67,
+    "name": "Ташкентский государственный экономический университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 68,
+    "name": "Ургенчский государственный университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 69,
+    "name": "Андижанский государственный педагогический институт",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 70,
+    "name": "Бакинский государственный университет",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 71,
+    "name": "Университет бизнеса и общества Людвигсхафена",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 72,
+    "name": "Jozef Goluchowski University of Applied Sciences",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 73,
+    "name": "Firat University",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 74,
+    "name": "Университет Киркларели",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 75,
+    "name": "Сельчукский университет",
+    "status": "missing",
+    "links": [
+      [
+        "Wikidata Q2667330",
+        "https://www.wikidata.org/wiki/Q2667330"
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Университет Хаджеттепе",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 77,
+    "name": "Анкарский университет",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 78,
+    "name": "Cyprus Aydin University",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 79,
+    "name": "Assumption University of Thailand",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 80,
+    "name": "Международный университет Даффодил",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 83,
+    "name": "Евразийская ассоциация университетов",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 84,
+    "name": "Евразийская ассоциация педагогических университетов",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 85,
+    "name": "Межпарламентская ассамблея СНГ",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 86,
+    "name": "Россотрудничество",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 87,
+    "name": "Российский центр науки и культуры",
+    "status": "missing",
+    "links": [
+      [
+        "Wikidata Q7382016",
+        "https://www.wikidata.org/wiki/Q7382016"
+      ]
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Erasmus+ (ЕС)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 89,
+    "name": "Ecosystem Research Network",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 90,
+    "name": "Всемирный форум “New Era & Epoch”",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 91,
+    "name": "DAAD (Германия)",
+    "status": "existing candidate",
+    "links": []
+  },
+  {
+    "id": 92,
+    "name": "KRJC — Кыргызско-Японский центр человеческого развития",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 93,
+    "name": "KOICA — Корейское агентство международного сотрудничества",
+    "status": "missing",
+    "links": [
+      [
+        "Официальная символика KOICA",
+        "https://www.koica.go.kr/koica_en/8036/subview.do"
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "name": "JASSO- японская организация поддержки иностранных студентов",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 95,
+    "name": "Фонд Русский мир",
+    "status": "missing",
+    "links": []
+  },
+  {
+    "id": 96,
+    "name": "JICA — Японское агентство международного сотрудничества",
+    "status": "existing candidate",
+    "links": []
+  }
+]

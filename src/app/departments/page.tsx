@@ -10,7 +10,7 @@ import DepartmentDirectory from "@/components/departments/DepartmentDirectory";
 
 
 export const metadata: Metadata = {
-  title: "Кафедры | БГУ",
+  title: "Кафедры",
   description: "Каталог кафедр Бишкекского государственного университета имени академика К. Карасаева",
 };
 
@@ -28,7 +28,7 @@ export default async function DepartmentsPage() {
             <p className="mt-5 max-w-2xl leading-relaxed text-blue-100"><PublicTextV13 value="Кафедры, указанные в доступных сведениях о факультетах университета. Перечень уточняется." /></p>
           </div>
         </section>
-<InteriorNav route="/departments"/>
+<InteriorNav route="/departments" showBreadcrumb={false}/>
 
         <section className="mx-auto max-w-7xl px-5 py-12 sm:px-8 bsu-page-body"><DepartmentDirectory items={items}/><p className="mt-8 text-xs text-slate-500"><PublicTextV13 value="Предварительный каталог на основе открытого реестра факультетов. Отсутствие кафедры в каталоге не означает, что она не существует." /></p></section>
       </main>

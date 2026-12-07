@@ -1,0 +1,39 @@
+[
+  {
+    "id": 58,
+    "name": "КазНУ имени аль-Фараби",
+    "url": "https://farabi.university/storage/files/2389092627659e80ba96e3b223904219_1.jpeg",
+    "page": "https://farabi.university/news/84889?lang=en",
+    "note": "2024 official logo artwork, English-language right panel cropped from two-panel image",
+    "status": "new candidate (manual review required)",
+    "method": "Python urllib",
+    "original_size": [
+      1415,
+      777
+    ],
+    "bytes": 22794
+  },
+  {
+    "id": 60,
+    "name": "Университет Туран (Алматы)",
+    "url": "https://turan.edu.kz/site-media/19751/01KW942Y8CSW9BVTR3D6C8DV6M.jpg",
+    "page": "https://turan.edu.kz/ru",
+    "note": "Official website branded image; verify complete university logo is visible",
+    "status": "new candidate (manual review required)",
+    "method": "Python urllib",
+    "original_size": [
+      1920,
+      1080
+    ],
+    "bytes": 18210
+  },
+  {
+    "id": 53,
+    "name": "БГПУ имени Максима Танка",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/%D0%93%D0%B5%D1%80%D0%B1_%D0%91%D0%93%D0%9F%D0%A3.png",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D1%80%D0%B1_%D0%91%D0%93%D0%9F%D0%A3.png",
+    "note": "Historical 2015 coat of arms, not verified as current; attribution CC BY-SA 4.0 required, check trademark",
+    "status": "failed",
+    "error": "Windows download failed: ~~~~~~~~~~\n    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-WebRequest], WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand\n"
+  }
+]

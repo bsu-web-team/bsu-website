@@ -1,0 +1,23 @@
+[
+  {
+    "id": 4,
+    "name": "РУДН",
+    "source": "https://www.rudn.ru/media/dlya-smi",
+    "assetUrl": "https://www.rudn.ru/storage/media/page/5fa2779c-52fe-433c-815c-83c5edb5ef67/3Tv97BWW3GdamYlx7qMiYth8gPs9GB01OXv3njhr.png",
+    "status": "candidate downloaded"
+  },
+  {
+    "id": 93,
+    "name": "KOICA",
+    "source": "https://commons.wikimedia.org/wiki/File:KOICA_official_logo_in_english.png",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/KOICA_official_logo_in_english.png",
+    "status": "candidate downloaded"
+  },
+  {
+    "id": 94,
+    "name": "JASSO",
+    "source": "https://commons.wikimedia.org/wiki/File:JASSO.svg",
+    "assetUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/JASSO.svg/512px-JASSO.svg.png",
+    "status": "failed: HTTP Error 400: Use thumbnail sizes listed on https://w.wiki/GHai"
+  }
+]

@@ -62,10 +62,10 @@ export const publicPages: Record<string, PublicPage> = {
       "zh-CN": "学术委员会"
     },
     "intro": {
-      "ru": "Решения и документы коллегиального органа университета.",
-      "ky": "Университеттин коллегиялык органынын чечимдери жана документтери.",
-      "en": "University council decisions and documents.",
-      "zh-CN": "大学学术委员会决议及文件。"
+      "ru": "В этом разделе представлены материалы о работе Учёного совета БГУ. Сведения о заседаниях доступны в новостях университета, а опубликованные документы — в соответствующем разделе сайта.",
+      "ky": "Бул бөлүмдө БМУнун Окумуштуулар кеңешинин иши тууралуу материалдар берилет. Жыйындар жөнүндө маалымат жаңылыктарда, ал эми жарыяланган документтер сайттын документтер бөлүмүндө жеткиликтүү.",
+      "en": "This section provides resources about the work of the BSU Academic Council. University news contains information about meetings, and published documents are available in the documents section.",
+      "zh-CN": "本栏目提供大学学术委员会工作相关资料。会议消息可在大学新闻中查看，已公布的文件可在网站文件栏目查阅。"
     },
     "links": [
       {
@@ -103,7 +103,7 @@ export const publicPages: Record<string, PublicPage> = {
     },
     "links": [
 {"label":{"ru":"Колледж БГУ","ky":"БМУнун колледжи","en":"BSU College","zh-CN":"大学附属学院"},"href":"/admissions/content/99f81b1ba387"},
-{"label":{"ru":"Учебный отдел","ky":"Окуу бөлүмү","en":"Academic office","zh-CN":"教务处"},"href":"/about/content/4b5c1d4d1174"},
+
       {"label":{"ru":"Администрация университета","ky":"Университеттин администрациясы","en":"University administration","zh-CN":"大学行政管理"},"href":"/about/content/e51bfd001417"},
       {"label":{"ru":"Отдел кадров","ky":"Кадрлар бөлүмү","en":"Human resources","zh-CN":"人事部门"},"href":"/about/content/cedab2bb4acb"},
       {"label":{"ru":"Совет по качеству","ky":"Сапат боюнча кеңеш","en":"Quality council","zh-CN":"质量委员会"},"href":"/about/content/c2e869419168"},
@@ -368,10 +368,10 @@ export const publicPages: Record<string, PublicPage> = {
       "zh-CN": "宿舍"
     },
     "intro": {
-      "ru": "Наличие мест, условия проживания и порядок заселения уточняйте в университете.",
-      "ky": "Бош орундарды жана жайгашуу шарттарын университеттен тактаңыз.",
-      "en": "Contact the university for vacancies and accommodation conditions.",
-      "zh-CN": "床位情况及入住条件请咨询大学。"
+      "ru": "Для получения места в общежитии обратитесь в университет. Уточните наличие свободных мест, стоимость проживания, перечень необходимых документов и сроки заселения. Иностранные студенты могут дополнительно ознакомиться с информацией в международном разделе.",
+      "ky": "Жатаканадан орун алуу үчүн университетке кайрылыңыз. Бош орундарды, жашоо акысын, керектүү документтерди жана жайгашуу мөөнөттөрүн тактаңыз. Чет өлкөлүк студенттер эл аралык бөлүмдөгү маалымат менен тааныша алышат.",
+      "en": "Contact the university to request accommodation. Ask about available rooms, accommodation fees, required documents and move-in dates. International students can also consult the international student information section.",
+      "zh-CN": "申请宿舍请联系大学，咨询空余床位、住宿费用、所需文件和入住时间。国际学生还可查阅留学生信息栏目。"
     },
     "links": [
       {

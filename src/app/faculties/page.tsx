@@ -11,7 +11,7 @@ import FacultyDirectory from "@/components/faculties/FacultyDirectory";
 
 
 export const metadata: Metadata = {
-  title: "Факультеты и институты | БГУ",
+  title: "Факультеты и институты",
   description: "Каталог факультетов и институтов Бишкекского государственного университета имени академика К. Карасаева.",
 };
 

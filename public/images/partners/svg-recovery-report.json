@@ -1,0 +1,58 @@
+[
+  {
+    "id": 17,
+    "name": "Сибирский федеральный университет",
+    "images": [
+      {
+        "file": "svg-recovery-assets/17-1.review.webp",
+        "source": "https://www.sfu-kras.ru/sites/all/themes/sfu2016/img/svg/main-logo-mobile.svg?v=1",
+        "status": "preview only (Python, node/sharp)"
+      },
+      {
+        "file": "svg-recovery-assets/17-2.review.webp",
+        "source": "https://www.sfu-kras.ru/sites/all/themes/sfu2016/img/svg/main-logo-short.svg?v=1",
+        "status": "preview only (Python, node/sharp)"
+      },
+      {
+        "file": "svg-recovery-assets/17-3.review.webp",
+        "source": "https://www.sfu-kras.ru/sites/all/themes/sfu2016/img/svg/main-logo.svg?v=1",
+        "status": "preview only (Python, node/sharp)"
+      }
+    ],
+    "previewCount": 3
+  },
+  {
+    "id": 56,
+    "name": "Могилёвский государственный университет им. Кулешова",
+    "images": [
+      {
+        "file": "remaining-review-assets/56-1.review.webp",
+        "source": "https://msu.by/images/univer/about/logo_dark.png",
+        "status": "ready for manual review"
+      }
+    ],
+    "previewCount": 1
+  },
+  {
+    "id": 92,
+    "name": "Кыргызско-Японский центр человеческого развития",
+    "images": [
+      {
+        "file": "svg-recovery-assets/92-1.review.webp",
+        "source": "https://krjc.kg/_nuxt/img/40142e2.svg",
+        "status": "preview only (Python, node/sharp)"
+      },
+      {
+        "file": "svg-recovery-assets/92-2.review.webp",
+        "source": "https://krjc.kg/_nuxt/img/fdee4b3.svg",
+        "status": "preview only (Python, node/sharp)"
+      },
+      {
+        "file": "svg-recovery-assets/92-3.review.webp",
+        "source": "https://krjc.kg/_nuxt/img/7d43087.svg",
+        "status": "preview only (Python, node/sharp)"
+      }
+    ],
+    "previewCount": 3
+  }
+]

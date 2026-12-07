@@ -1,0 +1,24 @@
+[
+  {
+    "id": 95,
+    "name": "Фонд «Русский мир»",
+    "url": "https://www.russkiymir.ru/fund/symbols/logos/Logo_2.jpg",
+    "page": "https://www.russkiymir.ru/fund/attribute.php",
+    "status": "new candidate",
+    "source_bytes": 37239,
+    "width": 285,
+    "height": 164,
+    "method": "python"
+  },
+  {
+    "id": 45,
+    "name": "Национальный университет Ханбат",
+    "url": "https://hanbat.ac.kr/images/kor/sub01/sub01_010301_img03.png",
+    "page": "https://hanbat.ac.kr/kor/sub01_010301.do",
+    "status": "new candidate",
+    "source_bytes": 9246,
+    "width": 125,
+    "height": 125,
+    "method": "python"
+  }
+]

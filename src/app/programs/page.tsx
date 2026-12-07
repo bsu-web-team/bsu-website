@@ -10,7 +10,7 @@ import Footer from "@/components/layout/Footer";
 import ProgramsDirectory from "@/components/programs/ProgramsDirectory";
 
 
-export const metadata: Metadata = { title: "Образовательные программы | БГУ", description: "Каталог программ бакалавриата, магистратуры и PhD БГУ." };
+export const metadata: Metadata = { title: "Образовательные программы", description: "Каталог программ бакалавриата, магистратуры и PhD БГУ." };
 export default async function ProgramsPage() {
  const programs = await getPrograms();
  return <div className="min-h-screen bg-[#f5f7fb] text-slate-900"><Header/><main>

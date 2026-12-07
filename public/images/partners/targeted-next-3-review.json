@@ -1,0 +1,40 @@
+[
+  {
+    "id": 12,
+    "name": "Чеченский государственный университет им. А.А. Кадырова",
+    "url": "https://festivalnauki.ru/upload/resize_cache/iblock/445/2000_2000_2/jry0291ngi1cefmgi91o1pfwfkrkr1l8.png",
+    "page": "https://festivalnauki.ru/o-festivale/participants/federalnoe-gosudarstvennoe-byudzhetnoe-uchrezhdenie-vysshego-profesionalnogo-obrazova/",
+    "note": "Third-party scientific-festival participant image; verify current official emblem",
+    "status": "NEW CANDIDATE — visual & legal review required",
+    "savedFile": "public\\images\\partners\\12.candidate.webp",
+    "size": [
+      1200,
+      1200
+    ],
+    "method": "Python (image/png)"
+  },
+  {
+    "id": 15,
+    "name": "Кубанский государственный университет",
+    "url": "https://education-in-russia.com/static/universities_logo/7/f/7/7f71449c7c84d9ca29affb8eed1b9e78.jpeg",
+    "page": "https://education-in-russia.com/education-in-russia/universities/kubanskiy-gosudarstvennyy-universitet",
+    "note": "Third-party education portal university profile; verify official logo",
+    "status": "FAILED",
+    "savedFile": null,
+    "error": "Python: The read operation timed out; PowerShell:    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-WebRequest], WebException\n    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand\n \n"
+  },
+  {
+    "id": 14,
+    "name": "Алтайский государственный университет",
+    "url": "https://s3.regru.cloud/e8bc765f-4a39-4e47-8324-622dbc9ccf7e/2025/12/altajskij-gosuniversitet-i-itig-so-ran-issleduyut-bronzovuyu-andronovskuyu-kulturu-v-yuzhnoj-sibiri-uralnovosti-ru-0.webp",
+    "page": "https://uralnovosti.ru/altajskij-gosuniversitet-i-itig-so-ran-issleduyut-bronzovuyu-andronovskuyu-kulturu-v-yuzhnoj-sibiri/",
+    "note": "Third-party news image; verify brand identity and reproduction rights",
+    "status": "NEW CANDIDATE — visual & legal review required",
+    "savedFile": "public\\images\\partners\\14.candidate.webp",
+    "size": [
+      750,
+      500
+    ],
+    "method": "Python (image/webp)"
+  }
+]
