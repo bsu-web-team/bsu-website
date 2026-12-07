@@ -1,8 +1,8 @@
-// BSU Architecture v1
+// BSU real content stage 4: verified archive links
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
-import ArchitectureView from "@/components/architecture/ArchitectureView";
-import {siteRegistry} from "@/lib/site-registry";
-import "@/components/architecture/architecture.css";
-export const metadata={robots:{index:false,follow:false}};
-export default function Page(){const entry=siteRegistry.find(e=>e.route==="/science/antiplagiarism")!;return <div className="min-h-screen bg-[#f5f7fa]"><Header/><ArchitectureView entry={entry} childrenEntries={siteRegistry.filter(e=>e.parent===entry.route)} /><Footer/></div>;}
+import CuratedArchiveSection from "@/components/content/CuratedArchiveSection";
+export const metadata = { title: "Антиплагиат", robots: { index: false, follow: false } };
+export default function Page() {
+  return <div className="min-h-screen bg-[#f5f7fb]"><Header/><CuratedArchiveSection title={"Антиплагиат"} description={"Материалы БГУ о проверке академических работ."} section={"science"} sources={[{"section": "science", "id": "afc75c7bc091", "label": "Памятка для студентов БГУ по системе «Антиплагиат»"}]}/><Footer/></div>;
+}

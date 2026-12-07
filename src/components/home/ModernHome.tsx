@@ -32,31 +32,35 @@ const copy: Record<Locale, Texts> = {
     explore:"Узнать об университете",apply:"Поступление",scroll:"Листайте вниз",photoLabel:"Место, где встречаются идеи",photoCaption:"Визуальная концепция. Здесь будет официальная фотография БГУ.",
     kicker:"Ваш маршрут",exploreTitle:"Начните с главного",exploreIntro:"Всё необходимое для поступления, учёбы и работы в университете — без лишних переходов.",facultyKicker:"Структура университета",facultyTitle:"Факультеты и институты БГУ",facultyIntro:"Выберите своё направление обучения.",allFaculties:"Все факультеты и институты",seeDetails:"Подробнее",
     studyKicker:"Образовательные возможности",studyTitle:"От первого курса до исследований",studyIntro:"Изучайте программы и найдите подходящий уровень образования.",bachelors:"Бакалавриат",masters:"Магистратура",research:"Наука и исследования",
-    newsKicker:"Жизнь университета",newsTitle:"События и новости",newsIntro:"Актуальные материалы из предварительного каталога университета.",allNews:"Читать все новости",servicesKicker:"Для студентов",servicesTitle:"Всё нужное — в одном месте",servicesIntro:"Быстрый доступ к разделам сайта и университетской информации.",documents:"Документы",programs:"Программы",library:"Библиотека",science:"Научная деятельность",closingTag:"Следующий шаг",closingTitle:"Твоя история начинается здесь",closingIntro:"Познакомьтесь с образовательными программами и условиями поступления.",closingCta:"Выбрать программу",sourceNotice:"Материалы и переводы предварительные. Перед официальной публикацией необходима проверка БГУ."
+    newsKicker:"Жизнь университета",newsTitle:"События и новости",newsIntro:"Новости и события университета.",allNews:"Читать все новости",servicesKicker:"Для студентов",servicesTitle:"Всё нужное — в одном месте",servicesIntro:"Быстрый доступ к разделам сайта и университетской информации.",documents:"Документы",programs:"Программы",library:"Библиотека",science:"Научная деятельность",closingTag:"Следующий шаг",closingTitle:"Твоя история начинается здесь",closingIntro:"Познакомьтесь с образовательными программами и условиями поступления.",closingCta:"Выбрать программу",sourceNotice:"Справочные материалы. Уточняйте актуальные сведения в университете."
   },
   ky: {
     eyebrow:"Мүмкүнчүлүктөр университети · Бишкек",headingOne:"Келечек билимден",headingTwo:"башталат",intro:"К. Карасаев атындагы Бишкек мамлекеттик университетинде билимге, жаңы багыттарга жана эл аралык мүмкүнчүлүктөргө жол ачыңыз.",
     explore:"Университет жөнүндө",apply:"Окууга кабыл алуу",scroll:"Төмөн карай жылдырыңыз",photoLabel:"Идеялар жолуккан мейкиндик",photoCaption:"Дизайн концепциясы. Бул жерге БМУнун расмий сүрөтү жайгаштырылат.",
     kicker:"Сиздин багытыңыз",exploreTitle:"Эң негизгисинен баштаңыз",exploreIntro:"Окууга тапшыруу, билим алуу жана университетте иштөө үчүн керектүү маалымат бир жерде.",facultyKicker:"Университет бүгүн",facultyTitle:"БМУнун факультеттери жана институттары",facultyIntro:"Факультеттер менен институттар билимдин ар кандай багыттарын жана өнүгүү мүмкүнчүлүктөрүн бириктирет.",allFaculties:"Бардык факультеттер жана институттар",seeDetails:"Кененирээк",
     studyKicker:"Билим алуу мүмкүнчүлүктөрү",studyTitle:"Биринчи курстан илимге чейин",studyIntro:"Программаларды карап чыгып, билим берүүнүн ылайыктуу баскычын тандаңыз.",bachelors:"Бакалавриат",masters:"Магистратура",research:"Илим жана изилдөөлөр",
-    newsKicker:"Университеттин жашоосу",newsTitle:"Окуялар жана жаңылыктар",newsIntro:"Университеттин алдын ала даярдалган жаңылыктар жыйнагынан материалдар.",allNews:"Бардык жаңылыктар",servicesKicker:"Студенттер үчүн",servicesTitle:"Керектүүнүн баары бир жерде",servicesIntro:"Сайттын бөлүмдөрүнө жана университет тууралуу маалыматка тез жетүү.",documents:"Документтер",programs:"Программалар",library:"Китепкана",science:"Илимий ишмердүүлүк",closingTag:"Кийинки кадам",closingTitle:"Сиздин тарыхыңыз ушул жерден башталат",closingIntro:"Билим берүү программалары жана кабыл алуу шарттары менен таанышыңыз.",closingCta:"Программаны тандоо",sourceNotice:"Материалдар жана котормолор алдын ала даярдалган. Расмий жарыялоодон мурда БМУ текшериши керек."
+    newsKicker:"Университеттин жашоосу",newsTitle:"Окуялар жана жаңылыктар",newsIntro:"Университеттин алдын ала даярдалган жаңылыктар жыйнагынан материалдар.",allNews:"Бардык жаңылыктар",servicesKicker:"Студенттер үчүн",servicesTitle:"Керектүүнүн баары бир жерде",servicesIntro:"Сайттын бөлүмдөрүнө жана университет тууралуу маалыматка тез жетүү.",documents:"Документтер",programs:"Программалар",library:"Китепкана",science:"Илимий ишмердүүлүк",closingTag:"Кийинки кадам",closingTitle:"Сиздин тарыхыңыз ушул жерден башталат",closingIntro:"Билим берүү программалары жана кабыл алуу шарттары менен таанышыңыз.",closingCta:"Программаны тандоо",sourceNotice:"Маалыматтык материалдар. Учурдагы маалыматты университеттен тактаңыз."
   },
   en: {
     eyebrow:"A university of opportunity · Bishkek",headingOne:"Your future starts",headingTwo:"with discovery",intro:"Explore knowledge, new disciplines and international opportunities at Bishkek State University named after K. Karasaev.",
     explore:"Discover BSU",apply:"Admissions",scroll:"Scroll to explore",photoLabel:"Where ideas come together",photoCaption:"Design concept. An approved BSU campus photo will appear here.",
     kicker:"Find your way",exploreTitle:"Start with what matters",exploreIntro:"Everything you need for admissions, study and campus life, in one place.",facultyKicker:"The university today",facultyTitle:"BSU Faculties and Institutes",facultyIntro:"Explore faculties and institutes spanning disciplines and opportunities for growth.",allFaculties:"All faculties and institutes",seeDetails:"Explore",
     studyKicker:"Learning opportunities",studyTitle:"From your first year to research",studyIntro:"Explore academic programs and find your next step.",bachelors:"Bachelor's programs",masters:"Master's programs",research:"Research and science",
-    newsKicker:"Campus life",newsTitle:"News and events",newsIntro:"Highlights from the university's preliminary news catalogue.",allNews:"View all news",servicesKicker:"Student resources",servicesTitle:"Everything in one place",servicesIntro:"Find essential university information and services quickly.",documents:"Documents",programs:"Programs",library:"Library",science:"Research",closingTag:"Take the next step",closingTitle:"Your story starts here",closingIntro:"Explore academic programs and admissions information.",closingCta:"Find a program",sourceNotice:"Content and translations are preliminary and require BSU review before official publication."
+    newsKicker:"Campus life",newsTitle:"News and events",newsIntro:"News and events from the university.",allNews:"View all news",servicesKicker:"Student resources",servicesTitle:"Everything in one place",servicesIntro:"Find essential university information and services quickly.",documents:"Documents",programs:"Programs",library:"Library",science:"Research",closingTag:"Take the next step",closingTitle:"Your story starts here",closingIntro:"Explore academic programs and admissions information.",closingCta:"Find a program",sourceNotice:"Reference information. Please confirm current details with the university."
   },
   "zh-CN": {
     eyebrow:"机遇之校 · 比什凯克",headingOne:"未来始于",headingTwo:"探索与学习",intro:"在以卡拉萨耶夫院士命名的比什凯克国立大学，探索知识、专业方向和国际发展机遇。",
     explore:"了解大学",apply:"招生信息",scroll:"向下探索",photoLabel:"思想交汇的地方",photoCaption:"设计概念展示。此处将使用大学提供的官方校园照片。",
     kicker:"开启旅程",exploreTitle:"从重要的事开始",exploreIntro:"招生、学习和校园生活所需信息，轻松获取。",facultyKicker:"今日大学",facultyTitle:"大学学院与研究所",facultyIntro:"探索涵盖不同学科与发展机会的学院和研究所。",allFaculties:"查看所有学院",seeDetails:"了解更多",
     studyKicker:"学习机会",studyTitle:"从本科到科学研究",studyIntro:"浏览专业项目，寻找适合自己的学习阶段。",bachelors:"本科项目",masters:"硕士项目",research:"科研与科学",
-    newsKicker:"校园生活",newsTitle:"新闻与活动",newsIntro:"大学新闻目录中的精选内容。",allNews:"查看全部新闻",servicesKicker:"学生服务",servicesTitle:"所需信息，一站获取",servicesIntro:"快速访问大学的重要信息与服务。",documents:"文件资料",programs:"专业目录",library:"图书馆",science:"科研活动",closingTag:"下一步",closingTitle:"你的故事从这里开始",closingIntro:"了解专业项目与招生信息。",closingCta:"选择专业",sourceNotice:"内容与译文均为初稿，正式发布前须经大学审核。"
+    newsKicker:"校园生活",newsTitle:"新闻与活动",newsIntro:"大学新闻目录中的精选内容。",allNews:"查看全部新闻",servicesKicker:"学生服务",servicesTitle:"所需信息，一站获取",servicesIntro:"快速访问大学的重要信息与服务。",documents:"文件资料",programs:"专业目录",library:"图书馆",science:"科研活动",closingTag:"下一步",closingTitle:"你的故事从这里开始",closingIntro:"了解专业项目与招生信息。",closingCta:"选择专业",sourceNotice:"本网站提供参考信息。最新详情请向大学核实。"
   }
 };
 
+function FacultyEmblem({src}:{src?:string}) {
+  const [failed,setFailed]=useState(false);
+  return src && !failed ? <span className="bsu-faculty-emblem"><Image src={src} alt="" width={140} height={140} unoptimized onError={()=>setFailed(true)}/></span> : <span className="bsu-faculty-symbol" aria-hidden="true"><GraduationCap size={36}/></span>;
+}
 const facultyLogoBySlug: Record<string, string> = {
   "pedagogical-education": "/images/faculty-logos/pedagogical-education.webp",
   "oriental-studies-international-relations": "/images/faculty-logos/oriental-studies-international-relations.webp",
@@ -113,14 +117,14 @@ const campusPhotos = [
   {
     main: "/images/home/bsu-sunlit-campus.webp",
     secondary: "https://www.siluxgc.com/image/2024-01-13/1195823654929203200.jpg",
-    mainFallback: "/images/home/bsu-sunlit-campus.webp",
+    mainFallback: "/images/home/bsu-main-entrance.webp",
     secondaryFallback: "/images/home/bsu-courtyard.webp",
     mainPosition: "center 52%", secondaryPosition: "center center"
   },
   {
     main: "/images/home/bsu-golden-campus.webp",
     secondary: "https://cdn.ruwiki.ru/commonswiki/files/thumb/2/27/BHU_fantan.jpg/1200px-BHU_fantan.jpg",
-    mainFallback: "/images/home/bsu-golden-campus.webp",
+    mainFallback: "/images/home/bsu-main-entrance.webp",
     secondaryFallback: "/images/home/bsu-courtyard.webp",
     mainPosition: "center 48%", secondaryPosition: "center center"
   }
@@ -217,7 +221,7 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
     )}
     <section className="bsu-portal" aria-labelledby="bsu-hero-heading">
       <div className="bsu-portal-noise" aria-hidden="true" />
-      <div className="bsu-portal-topline" aria-hidden="true"><span>BSU <i>×</i> BISHKEK</span><span>EST. / UNIVERSITY</span></div>
+      <div className="bsu-portal-topline" aria-hidden="true"><span>{{ru:"БГУ · БИШКЕК",ky:"БМУ · БИШКЕК",en:"BSU · BISHKEK","zh-CN":"大学 · 比什凯克"}[locale]}</span><span>{{ru:"УНИВЕРСИТЕТ",ky:"УНИВЕРСИТЕТ",en:"UNIVERSITY","zh-CN":"大学"}[locale]}</span></div>
       <div className="bsu-portal-stage">
         <div className="bsu-portal-typography">
           <p className="bsu-portal-overline"><span className="bsu-portal-pulse" />{c.eyebrow}</p>
@@ -227,25 +231,25 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
             <p>{slide.description}</p>
           </div>
           <div className="bsu-portal-links">
-            <Link href="/admissions" className="bsu-portal-primary">{c.apply}<ArrowUpRight size={20}/></Link>
+            <Link href="/admissions" className="bsu-portal-primary">{c.apply}<ArrowRight size={20}/></Link>
             <Link href="/about" className="bsu-portal-secondary">{c.explore}<ArrowRight size={19}/></Link>
           </div>
-          <div className="bsu-portal-minitext"><span>KY / RU / EN / 中文</span><span>{c.scroll} ↓</span></div>
+          <div className="bsu-portal-minitext"><span>KY / RU / EN / 中文</span></div>
         </div>
         <div className="bsu-portal-gallery" aria-label={c.photoLabel}>
-          <div className="bsu-portal-massive" aria-hidden="true">БГУ</div>
+          <div className="bsu-portal-massive" aria-hidden="true">{{ru:"БГУ",ky:"БМУ",en:"BSU","zh-CN":"大学"}[locale]}</div>
           <div className="bsu-portal-frame bsu-portal-frame-one">
             {campusPhotos.map((photo,index)=><div key={index} className={`bsu-portal-image${activeSlide===index?' is-on':''}`} style={{backgroundImage:`url("${photo.main}"), url("${photo.mainFallback}")`,backgroundPosition:`${photo.mainPosition}, ${photo.mainPosition}`,backgroundSize:"cover, cover",backgroundRepeat:"no-repeat"}} aria-hidden="true"/>)}
 
             <div className="bsu-portal-overlay" />
-            <div className="bsu-portal-frame-tag">01 / {locale === 'ru' ? 'КАМПУС' : locale === 'ky' ? 'КАМПУС' : locale === 'en' ? 'CAMPUS' : '校园'}</div>
+            <div className="bsu-portal-frame-tag">{String(activeSlide+1).padStart(2,"0")} / {locale === 'ru' ? 'КАМПУС' : locale === 'ky' ? 'КАМПУС' : locale === 'en' ? 'CAMPUS' : '校园'}</div>
           </div>
           <div className="bsu-portal-frame bsu-portal-frame-two" aria-hidden="true">
             {campusPhotos.map((photo,index)=><div key={index} className={`bsu-portal-image${activeSlide===index?' is-on':''}`} style={{backgroundImage:`url("${photo.secondary}"), url("${photo.secondaryFallback}")`,backgroundPosition:`${photo.secondaryPosition}, ${photo.secondaryPosition}`,backgroundSize:"cover, cover",backgroundRepeat:"no-repeat"}} aria-hidden="true"/>)}
 
             <div className="bsu-portal-overlay" />
           </div>
-          <div className="bsu-portal-ring" aria-hidden="true"><span>BSU</span><span>✳</span></div>
+          <div className="bsu-portal-ring" aria-hidden="true"><span>{{ru:"БГУ",ky:"БМУ",en:"BSU","zh-CN":"大学"}[locale]}</span><span>✳</span></div>
           <div className="bsu-portal-caption">{locale === 'ru' ? 'Идеи. Люди. Будущее.' : locale === 'ky' ? 'Идеялар. Адамдар. Келечек.' : locale === 'en' ? 'Ideas. People. Future.' : '思想 · 人才 · 未来'}</div>
         </div>
       </div>
@@ -257,7 +261,7 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
         <div className="bsu-portal-dots" role="group" aria-label={locale === 'ru' ? 'Слайды главной страницы' : locale === 'ky' ? 'Башкы беттин слайддары' : locale === 'en' ? 'Homepage slides' : '首页轮播幻灯片'}>
           {signatureSlides[locale].map((_,index)=><button key={index} type="button" aria-label={`${index+1}/3`} aria-current={activeSlide===index?'true':undefined} className={`bsu-portal-dot${activeSlide===index?' is-active':''}`} onClick={()=>setActiveSlide(index)}><span>{activeSlide===index && <i key={`${activeSlide}-${locale}`}/>}</span></button>)}
         </div>
-        <span className="bsu-portal-navigator-label">{c.scroll}<ArrowUpRight size={14}/></span>
+        <span className="bsu-portal-navigator-label">{c.scroll} ↓</span>
       </div>
     </section>
 
@@ -270,7 +274,7 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
           <span className="flex items-center gap-4">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/10"><GraduationCap size={25}/></span>
             <span className="flex flex-col gap-1">
-              <span className="text-xs font-medium uppercase tracking-[0.17em] text-blue-200">BSU / DOCUMENTS</span>
+              <span className="text-xs font-medium uppercase tracking-[0.17em] text-blue-200">{({ru:"Документы",ky:"Документтер",en:"Documents","zh-CN":"文件"})[locale]}</span>
               <span className="text-lg font-semibold">{({ru:"Аккредитация БГУ",ky:"БМУнун аккредитациясы",en:"BSU Accreditation","zh-CN":"大学认证文件"})[locale]}</span>
               <span className="text-sm text-blue-100">{({ru:"Сертификаты и официальные документы",ky:"Сертификаттар жана расмий документтер",en:"Certificates and official documents","zh-CN":"证书与官方文件"})[locale]}</span>
             </span>
@@ -282,7 +286,7 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
         <div className="bsu-quick-grid">{paths.map((item,i)=>{
           const Icon=item.icon;
           return <Link key={item.href} href={item.href} className="bsu-quick-card" data-bsu-reveal style={{transitionDelay:`${i*65}ms`}}>
-            <div className="bsu-card-top"><span>{String(i+1).padStart(2,"0")}</span><ArrowUpRight size={20}/></div>
+            <div className="bsu-card-top"><span>{String(i+1).padStart(2,"0")}</span><ArrowRight size={20}/></div>
             <div className="bsu-quick-icon"><Icon size={29}/></div>
             <h3>{shortcutLabels[item.key]}</h3><span className="bsu-card-line" />
           </Link>;
@@ -292,7 +296,7 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
 
     <section id="rector-greeting" className="bsu-rector-block bsu-container" aria-labelledby="bsu-rector-title">
       <div className="bsu-rector-photo"><Image src="/images/rector-bsu.jpg" alt={({ru:"Дылдаев Мирлан Муктарович",ky:"Дылдаев Мирлан Муктарович",en:"Mirlan Muktarovich Dyldaev","zh-CN":"米尔兰·迪尔达耶夫"})[locale]} width={853} height={1024} sizes="(max-width: 640px) 210px, 300px" /></div>
-      <div className="bsu-rector-copy"><p className="bsu-kicker">BSU / UNIVERSITY</p><h2 id="bsu-rector-title">{({ru:"Приветствие ректора",ky:"Ректордун кайрылуусу",en:"Rector’s greeting","zh-CN":"校长致辞"})[locale]}</h2>
+      <div className="bsu-rector-copy"><p className="bsu-kicker">{({ru:"Университет",ky:"Университет",en:"University","zh-CN":"大学"})[locale]}</p><h2 id="bsu-rector-title">{({ru:"Приветствие ректора",ky:"Ректордун кайрылуусу",en:"Rector’s greeting","zh-CN":"校长致辞"})[locale]}</h2>
       <p className="bsu-rector-message">{({ru:"Приветствую Вас на официальном сайте Бишкекского государственного университета имени академика Кусеина Карасаева. Я искренне рад, что вы проявляете интерес к нашему университету.",ky:"Академик Кусеин Карасаев атындагы Бишкек мамлекеттик университетинин расмий сайтына кош келиңиздер. Биздин университетке кызыгуу көрсөтүп жатканыңызга чын жүрөктөн кубанычтамын!",en:"Welcome to the official website of Bishkek State University named after Academician Kusein Karasaev. I am sincerely glad that you are interested in our university.","zh-CN":"欢迎来到比什凯克国立库塞因·卡拉萨耶夫院士大学官方网站。我真的很高兴您对我们大学感兴趣。"})[locale]}</p>
       <div className="bsu-rector-sign"><strong>{({ru:"Дылдаев Мирлан Муктарович",ky:"Дылдаев Мирлан Муктарович",en:"Mirlan Muktarovich Dyldaev","zh-CN":"米尔兰·迪尔达耶夫"})[locale]}</strong><span>{({ru:"Ректор БГУ",ky:"БМУнун ректору",en:"Rector of BSU","zh-CN":"比什凯克国立大学校长"})[locale]}</span></div></div>
     </section>
@@ -303,7 +307,7 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
         <div className="relative grid items-center gap-5 px-6 py-7 sm:px-10 sm:py-10 lg:grid-cols-[1.35fr_1fr] lg:gap-8">
           <div className="min-w-0">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#bad3eb] bg-white/80 px-3 py-1.5 text-[11px] font-extrabold tracking-[.12em] text-[#24517f]">
-              <span className="size-2 rounded-full bg-[#2c85c8]" aria-hidden="true"/> BSU / DIGITAL
+              <span className="size-2 rounded-full bg-[#2c85c8]" aria-hidden="true"/> {({ru:"Цифровые сервисы",ky:"Санарип кызматтар",en:"Digital services","zh-CN":"数字服务"})[locale]}
             </div>
             <h2 className="mt-4 max-w-2xl text-[clamp(26px,3.2vw,46px)] font-extrabold leading-[1.12] tracking-tight">{({ru:"Образовательный портал АВН",ky:"AVN билим берүү порталы",en:"AVN education portal","zh-CN":"AVN 教育门户"})[locale]}</h2>
             <p className="mt-3 max-w-lg text-sm leading-relaxed text-[#405c79] sm:text-base">{({ru:"Расписание занятий и электронные образовательные сервисы БГУ — в одном месте.",ky:"БМУнун сабактар жадыбалы жана электрондук билим берүү кызматтары — бир жерде.",en:"Class schedules and BSU online education services in one place.","zh-CN":"在同一平台查看课程表及比什凯克国立大学在线教育服务。"})[locale]}</p>
@@ -328,16 +332,14 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
 
     <section id="education" className="bsu-section bsu-section-white">
       <div className="bsu-container">
-        <div data-bsu-reveal className="bsu-section-heading bsu-heading-between"><div><p className="bsu-kicker">02 / {c.facultyKicker}</p><h2>{c.facultyTitle}</h2><p>{c.facultyIntro}</p></div><Link href="/faculties" className="bsu-text-link">{c.allFaculties}<ArrowUpRight size={18}/></Link></div>
+        <div data-bsu-reveal className="bsu-section-heading bsu-heading-between"><div><p className="bsu-kicker">02 / {c.facultyKicker}</p><h2>{c.facultyTitle}</h2><p>{c.facultyIntro}</p></div><Link href="/faculties" className="bsu-text-link">{c.allFaculties}<ArrowRight size={18}/></Link></div>
         <div className="bsu-motion-faculty-tools"><button type="button" onClick={()=>scrollFaculties(-1)} aria-label={labels.facultyPrevious}><ChevronLeft size={22}/></button><button type="button" onClick={()=>scrollFaculties(1)} aria-label={labels.facultyNext}><ChevronRight size={22}/></button></div>
         <div ref={facultyRailRef} className="bsu-faculty-grid bsu-motion-faculty-rail">{facultyItems.map((faculty,i)=>{
           const name=faculty.labels?.[locale] ?? translateContent(faculty.name,locale);
           const category=faculty.slug === "college" ? ({ru:"Колледж",ky:"Колледж",en:"College","zh-CN":"学院"}[locale]) : faculty.slug === "international-education-center" ? ({ru:"Институт",ky:"Институт",en:"Institute","zh-CN":"学院"}[locale]) : translateContent(faculty.category,locale);
           return <Link key={faculty.slug} href={faculty.href} className="bsu-faculty-card">
-            <div className={`bsu-faculty-art bsu-faculty-art-${i+1}`}><span className="bsu-faculty-number">0{i+1}</span>{facultyLogoBySlug[faculty.slug]
-              ? <span className="bsu-faculty-emblem"><Image src={facultyLogoBySlug[faculty.slug]} alt={`Эмблема: ${faculty.name}`} width={140} height={140} unoptimized /></span>
-              : <span className="bsu-faculty-symbol"><GraduationCap size={36}/></span>}</div>
-            <div className="bsu-faculty-info"><span className="bsu-faculty-type">{category}</span><h3>{name}</h3><span className="bsu-faculty-more">{c.seeDetails}<ArrowUpRight size={17}/></span></div>
+            <div className={`bsu-faculty-art bsu-faculty-art-${i+1}`}><span className="bsu-faculty-number">{String(i+1).padStart(2,"0")}</span><FacultyEmblem src={facultyLogoBySlug[faculty.slug]}/></div>
+            <div className="bsu-faculty-info"><span className="bsu-faculty-type">{category}</span><h3>{name}</h3><span className="bsu-faculty-more">{c.seeDetails}<ArrowRight size={17}/></span></div>
           </Link>;
         })}</div>
       </div>
@@ -347,7 +349,7 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
 
     <section id="news" className="bsu-section bsu-section-light">
       <div className="bsu-container">
-        <div data-bsu-reveal className="bsu-section-heading bsu-heading-between"><div><p className="bsu-kicker">04 / {c.newsKicker}</p><h2>{c.newsTitle}</h2><p>{c.newsIntro}</p></div><Link href="/news" className="bsu-text-link">{c.allNews}<ArrowUpRight size={18}/></Link></div>
+        <div data-bsu-reveal className="bsu-section-heading bsu-heading-between"><div><p className="bsu-kicker">03 / {c.newsKicker}</p><h2>{c.newsTitle}</h2><p>{c.newsIntro}</p></div><Link href="/news" className="bsu-text-link">{c.allNews}<ArrowRight size={18}/></Link></div>
         <div className="bsu-news-grid">{latest.map((item,i)=><Link key={item.slug} href={`/news/${item.slug}`} className="bsu-news-card" data-bsu-reveal style={{transitionDelay:`${i*70}ms`}}><div className={`bsu-news-art bsu-news-art-${i+1}`}><Newspaper size={35}/><span>{newsCategories[item.category]}</span></div><div className="bsu-news-body"><p className="bsu-news-date"><CalendarDays size={15}/>{formatLocalizedNewsDate(item.date,locale)}</p><h3>{item.title}</h3><p>{item.excerpt}</p><span className="bsu-news-arrow"><ArrowUpRight size={19}/></span></div></Link>)}</div>
       </div>
     </section>
@@ -355,7 +357,7 @@ const sortedNews = [...newsRecords].sort((a, b) => b.date.localeCompare(a.date))
     
 
     
-    <PartnersCarousel showLink/><p className="bsu-container bsu-editorial-note">{c.sourceNotice}</p>
+    <PartnersCarousel showLink/>
   </main>;
 }
 

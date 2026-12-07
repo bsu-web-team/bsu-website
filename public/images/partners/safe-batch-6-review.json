@@ -1,0 +1,93 @@
+[
+  {
+    "id": 53,
+    "name": "Белорусский государственный педагогический университет имени Максима Танка",
+    "status": "missing",
+    "sources": [
+      "https://bspu.by/"
+    ],
+    "attempts": [
+      "https://bspu.by/: no strong header logo marker found"
+    ],
+    "suggestions": []
+  },
+  {
+    "id": 67,
+    "name": "Ташкентский государственный экономический университет",
+    "status": "new candidate",
+    "sources": [
+      "https://tsue.uz/",
+      "https://fie.tsue.uz/tsue/"
+    ],
+    "attempts": [
+      "https://tsue.uz/: no strong header logo marker found"
+    ],
+    "suggestions": [
+      {
+        "url": "https://fie.tsue.uz/media/tsue/logo_tYDXM3s.jpeg",
+        "score": 10,
+        "hint": "  Ташкентский государственный экономический университет  /media/tsue/logo_tYDXM3s.jpeg "
+      }
+    ],
+    "asset": "https://fie.tsue.uz/media/tsue/logo_tYDXM3s.jpeg",
+    "page": "https://fie.tsue.uz/tsue/",
+    "dimensions": "224x224",
+    "bytes": 14568
+  },
+  {
+    "id": 56,
+    "name": "Могилёвский государственный университет имени А. А. Кулешова",
+    "status": "review only",
+    "sources": [
+      "https://mogilevsku.com/"
+    ],
+    "attempts": [
+      "https://mogilevsku.com/: low confidence (6), review only"
+    ],
+    "suggestions": [
+      {
+        "url": "https://mogilevsku.com/index_files/gerb_gl.png",
+        "score": 6,
+        "hint": "sp-retina-logo hidden-xs  Могилевский государственный университет имени А.А.Кулешова  ./index_files/gerb_gl.png "
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Полоцкий государственный университет имени Евфросинии Полоцкой",
+    "status": "missing",
+    "sources": [
+      "https://www.psu.by/"
+    ],
+    "attempts": [
+      "https://www.psu.by/: Python: HTTP Error 503: Service Unavailable; PowerShell: dErrorId : ParameterArgumentValidationError,Microsoft.PowerShell.Commands.InvokeWebRequestCommand\n \n"
+    ],
+    "suggestions": []
+  },
+  {
+    "id": 95,
+    "name": "Фонд «Русский мир»",
+    "status": "missing",
+    "sources": [
+      "https://russkiymir.ru/"
+    ],
+    "attempts": [
+      "https://russkiymir.ru/: no strong header logo marker found"
+    ],
+    "suggestions": []
+  },
+  {
+    "id": 52,
+    "name": "Минский государственный лингвистический университет (переименован)",
+    "status": "missing",
+    "sources": [
+      "https://www.bsu-fl.by/",
+      "https://mslu.by/"
+    ],
+    "attempts": [
+      "https://www.bsu-fl.by/: Python: <urlopen error [Errno 11001] getaddrinfo failed>; PowerShell: dErrorId : ParameterArgumentValidationError,Microsoft.PowerShell.Commands.InvokeWebRequestCommand\n \n",
+      "https://mslu.by/: Python: <urlopen error [Errno 11002] getaddrinfo failed>; PowerShell: dErrorId : ParameterArgumentValidationError,Microsoft.PowerShell.Commands.InvokeWebRequestCommand\n \n"
+    ],
+    "suggestions": []
+  }
+]

@@ -24,9 +24,10 @@ export default function ContactsLocalized() {
           <div className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
             <h2 className="text-2xl font-bold text-[#204774]">{t.addressTitle}</h2>
             <p className="mt-4 leading-7 text-slate-700">{t.address}</p>
+            <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(contactData.address)}`} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block font-semibold text-[#204774] underline">{{ru:"Открыть на карте",ky:"Картадан көрүү",en:"Open map","zh-CN":"打开地图"}[locale]} ↗</a>
             <h3 className="mt-7 font-bold text-[#204774]">{t.email}</h3>
             <a className="mt-2 inline-block text-blue-800 underline" href={`mailto:${contactData.email}`}>{contactData.email}</a>
-            <p className="mt-7 text-sm text-slate-500">{t.advice}</p>
+            <h3 className="mt-7 font-bold text-[#204774]">{{ru:"Часы приёма",ky:"Кабыл алуу убактысы",en:"Reception hours","zh-CN":"接待时间"}[locale]}</h3><p className="mt-2 text-sm text-slate-600">{t.advice}</p>
           </div>
           <div className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
             <h2 className="text-2xl font-bold text-[#204774]">{t.phones}</h2>

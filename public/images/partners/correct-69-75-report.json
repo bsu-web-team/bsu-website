@@ -1,0 +1,22 @@
+[
+  {
+    "id": 69,
+    "name": "Андижанский государственный педагогический институт",
+    "url": "https://lib.adpi.uz/img/brand2-rm.png",
+    "source_page": "https://lib.adpi.uz/",
+    "note": "Round blue ADPI seal with institute name, 2021; direct image from institutional library site",
+    "status": "new candidate (unverified)",
+    "bytes": 219710,
+    "method": "Python urllib"
+  },
+  {
+    "id": 75,
+    "name": "Сельчукский университет",
+    "url": "https://selcuk.edu.tr/img/logo_tr.png",
+    "source_page": "https://selcuk.edu.tr/anasayfa/detay/39868",
+    "note": "Official university crest from main university domain, not university radio branding",
+    "status": "new candidate (unverified)",
+    "bytes": 206950,
+    "method": "Python urllib"
+  }
+]

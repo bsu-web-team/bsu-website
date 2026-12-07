@@ -387,3 +387,29 @@
 .bsu-modern-home .bsu-faculty-art:has(.bsu-faculty-emblem) .bsu-faculty-number{color:#f1cc83;z-index:2}
 @media(prefers-reduced-motion:reduce){.bsu-modern-home .bsu-faculty-emblem{transition:none}}
 
+/* BSU STAGE 2 — 901–1150px landscape tablet / small laptop */
+@media (min-width:901px) and (max-width:1150px) {
+  .bsu-modern-home .bsu-portal-stage {grid-template-columns:minmax(0, 1fr) minmax(0, .95fr);min-height:600px;}
+  .bsu-modern-home .bsu-portal-typography {padding:40px 8px 46px clamp(24px,3vw,44px);min-width:0;}
+  .bsu-modern-home .bsu-portal-words {width:100%;max-width:100%;min-width:0;}
+  .bsu-modern-home .bsu-portal-words h1 {font-size:clamp(39px,4.3vw,54px);line-height:1.08;letter-spacing:-.055em;overflow-wrap:anywhere;}
+  .bsu-modern-home .bsu-portal-words p {font-size:14px;line-height:1.6;max-width:430px;}
+  .bsu-modern-home .bsu-portal-links {gap:8px;margin-top:22px;}
+  .bsu-modern-home .bsu-portal-primary,.bsu-modern-home .bsu-portal-secondary {font-size:12px;padding:12px 13px;gap:8px;}
+  .bsu-modern-home .bsu-portal-minitext {margin-top:30px;}
+  .bsu-modern-home .bsu-portal-gallery {min-width:0;min-height:550px;}
+  .bsu-modern-home .bsu-portal-frame-one {left:10%;width:69%;}
+  .bsu-modern-home .bsu-portal-frame-two {right:-2%;width:35%;}
+}
+/* Stage 2 marker end */
+
+/* BSU visually safe tablet layout */
+@media (min-width:901px) and (max-width:1150px) {
+  .bsu-modern-home .bsu-portal-stage {grid-template-columns:minmax(0,1fr);min-height:auto;}
+  .bsu-modern-home .bsu-portal-typography {padding:64px clamp(24px,5vw,60px) 24px;}
+  .bsu-modern-home .bsu-portal-words {width:100%;max-width:780px;}
+  .bsu-modern-home .bsu-portal-words h1 {font-size:clamp(48px,6vw,70px);overflow-wrap:anywhere;}
+  .bsu-modern-home .bsu-portal-gallery {min-height:440px;}
+  .bsu-modern-home .bsu-portal-frame-one {left:13%;top:2%;width:64%;height:84%;}
+  .bsu-modern-home .bsu-portal-frame-two {right:3%;top:25%;width:39%;height:65%;}
+}

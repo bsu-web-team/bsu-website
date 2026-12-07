@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight, Search } from "lucide-react";
+import { ArrowRight, Search } from "lucide-react";
 import type { DepartmentRecord } from "@/lib/department-data";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { publicV13Text } from "@/lib/public-v13-i18n";
@@ -50,11 +50,11 @@ export default function DepartmentDirectory({ items }: { items: DepartmentRecord
             <li key={department.slug}>
               <Link href={`/departments/${department.slug}`} className="group flex h-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-blue-200 hover:shadow-lg">
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wide text-[#a48652]">{publicV13Text("Кафедра",locale)}</p>
+                  {!publicV13Text(department.name,locale).toLocaleLowerCase(locale).startsWith(publicV13Text("Кафедра",locale).toLocaleLowerCase(locale)) && <p className="text-xs font-semibold uppercase tracking-wide text-[#a48652]">{publicV13Text("Кафедра",locale)}</p>}
                   <h2 className="mt-3 text-lg font-bold leading-snug text-[#204774]">{publicV13Text(department.name,locale)}</h2>
                   <p className="mt-4 text-sm leading-6 text-slate-600">{publicV13Text(department.facultyName,locale)}</p>
                 </div>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#204774]">{publicV13Text("Подробнее",locale)} <ArrowUpRight size={17} className="transition group-hover:translate-x-1" /></span>
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#204774]">{publicV13Text("Подробнее",locale)} <ArrowRight size={17} className="transition group-hover:translate-x-1" /></span>
               </Link>
             </li>
           ))}

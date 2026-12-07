@@ -1,0 +1,99 @@
+[
+  {
+    "id": 53,
+    "name": "БГПУ имени Максима Танка",
+    "source_page": "https://bspu.by/",
+    "status": "new candidate",
+    "proposals": [
+      {
+        "url": "https://bspu.by/storage/sites/stats/JnR195UpPoIVEOV3RfE41UUo05r36FzFQFdX1gR9.jpg",
+        "alt": "Белорусский государственный педагогический университет имени Максима Танка",
+        "score": 10
+      },
+      {
+        "url": "https://bspu.by/storage/sites/main/posts/bb5732bd-c0ce-47d9-bc6c-82f666a38cb1/cover/01M8E5GRBPP2JR6EGWG5KSRMSX.jpg",
+        "alt": "День БГПУ в «Зубренке»: диалог о будущей профессии",
+        "score": 10
+      },
+      {
+        "url": "https://bspu.by/storage/sites/main/posts/7ed0fb29-2628-41e9-8e44-18d2fb00697c/cover/01M8E6RJK7CWC73KXKC342HFFG.png",
+        "alt": "Закон и безопасность: иностранным студентам БГПУ рассказали о правовых аспектах проживания в Беларуси",
+        "score": 10
+      },
+      {
+        "url": "https://bspu.by/storage/sites/main/posts/5fa33605-543e-47a4-a52b-1412ec03f93e/cover/01M8E6MZX43PXSEHTQG44HY9K8.PNG",
+        "alt": "Сборная команда работников БГПУ – серебряный призер соревнований по плаванию",
+        "score": 10
+      },
+      {
+        "url": "https://bspu.by/storage/sites/main/posts/1215ce94-623f-4b08-8a36-a8c1606288b4/cover/01M86VE0F197YX0HY3B2Z7D2G4.jpg",
+        "alt": "Как защитить студентов от кибермошенников: в БГПУ состоялось заседание для кураторов и воспитателей",
+        "score": 10
+      }
+    ],
+    "source": "https://bspu.by/storage/sites/stats/JnR195UpPoIVEOV3RfE41UUo05r36FzFQFdX1gR9.jpg",
+    "size": [
+      800,
+      352
+    ],
+    "bytes": 103104
+  },
+  {
+    "id": 70,
+    "name": "Бакинский государственный университет",
+    "source_page": "https://sdg.bsu.edu.az/allnews/4/contact-us",
+    "status": "new candidate",
+    "proposals": [
+      {
+        "url": "https://sdg.bsu.edu.az/assets/images/logos/bsu-logo.webp",
+        "alt": "Logo BSU",
+        "score": 15
+      },
+      {
+        "url": "https://sdg.bsu.edu.az/assets/images/logos/bsu-logo.webp",
+        "alt": "BSU logo",
+        "score": 15
+      }
+    ],
+    "source": "https://sdg.bsu.edu.az/assets/images/logos/bsu-logo.webp",
+    "size": [
+      150,
+      150
+    ],
+    "bytes": 19264
+  },
+  {
+    "id": 46,
+    "name": "Пусанский университет иностранных исследований",
+    "source_page": "https://sec.bufs.ac.kr/bbs/board.php?bo_table=aboutbufs",
+    "status": "new candidate",
+    "proposals": [
+      {
+        "url": "https://sec.bufs.ac.kr/data/logo/top_logo_c.png?ver=20261130",
+        "alt": "BUFS",
+        "score": 15
+      },
+      {
+        "url": "https://sec.bufs.ac.kr/data/logo/top_logo_w.png?ver=20261130",
+        "alt": "BUFS",
+        "score": 15
+      }
+    ],
+    "brand_downloads": [
+      "https://www.bufs.ac.kr/down/mark01.zip"
+    ],
+    "source": "https://sec.bufs.ac.kr/data/logo/top_logo_c.png?ver=20261130",
+    "size": [
+      248,
+      52
+    ],
+    "bytes": 5772
+  },
+  {
+    "id": 67,
+    "name": "Ташкентский государственный экономический университет",
+    "source_page": "https://irc.tsue.uz/",
+    "status": "no unambiguous header identity image",
+    "proposals": []
+  }
+]

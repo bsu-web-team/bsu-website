@@ -1,4 +1,5 @@
 import { archiveIndex } from "@/lib/archive-index";
+import { siteRegistry } from "@/lib/site-registry";
 import { migratedPages } from "@/lib/migration-index";
 import { faculties } from '@/lib/faculty-data';
 import { departments } from '@/lib/department-data';
@@ -38,8 +39,10 @@ const cache = new Map<Locale,SearchRecord[]>();
 export function buildIndex(locale:Locale):SearchRecord[]{
  const existing=cache.get(locale); if(existing)return existing;
  const map=new Map<string,SearchRecord>();
+ const hidden=new Set(siteRegistry.filter(entry=>entry.implementation==="scaffold").map(entry=>entry.route));
  const tr=(s:string)=>translateContent(s,locale);
  const add=(href:string,category:Category,title:string,description:string,values:(string|undefined)[])=>{
+  if(hidden.has(href)||href.startsWith("/admin"))return;
   const aliases=[...values.filter((v):v is string=>!!v).flatMap(v=>locales.map(l=>translateContent(v,l))),...(synonyms[href]??[])];
   const old=map.get(href);if(old){old.aliases.push(title,description,...aliases);return;}
   map.set(href,{href,category,title,description,aliases});
@@ -53,7 +56,7 @@ export function buildIndex(locale:Locale):SearchRecord[]{
  const navs=locales.flatMap(l=>getNavigation(l).flatMap(s=>s.groups.flatMap(g=>g.links.flatMap(a=>a.href?[{href:a.href,label:a.label}]:[]))));
  for(const section of getNavigation(locale))for(const group of section.groups)for(const link of group.links){if(link.href?.startsWith('/')&&!link.href.startsWith('/admin'))add(link.href,'pages',link.label,section.title,navs.filter(x=>x.href===link.href).map(x=>x.label));}
  for(const p of migratedPages)add(p.href,"pages",p.title,p.description,[p.title,p.description]);
- for(const p of archiveIndex)add(p.href,"pages",p.title,p.description,[p.title,p.description,...p.variants.map(v=>v.title)]);
+ for(const p of archiveIndex.filter(item=>!["4a7945d1774b", "29ab29fe2249"].includes(item.id)))add(p.href,"pages",p.title,p.description,[p.title,p.description,...p.variants.map(v=>v.title)]);
  const result=[...map.values()];cache.set(locale,result);return result;
 }
 export function normalize(s:string){return s.normalize('NFKC').toLowerCase().replace(/ё/g,'е').replace(/[^\p{L}\p{N}]+/gu,' ').trim();}

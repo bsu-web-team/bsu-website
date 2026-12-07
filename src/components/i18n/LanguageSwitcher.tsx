@@ -4,7 +4,7 @@ import { Globe, ChevronDown, Check } from "lucide-react";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { locales, type Locale } from "@/lib/i18n";
 const names: Record<Locale,string> = {ru:"Русский",ky:"Кыргызча",en:"English","zh-CN":"中文"};
-const short: Record<Locale,string> = {ru:"RU",ky:"KG",en:"EN","zh-CN":"中文"};
+const short: Record<Locale,string> = {ru:"RU",ky:"KY",en:"EN","zh-CN":"中文"};
 const labels: Record<Locale,string> = {ru:"Выбрать язык",ky:"Тилди тандоо",en:"Choose language","zh-CN":"选择语言"};
 export default function LanguageSwitcher(){
  const {locale,setLocale}=useLocale();

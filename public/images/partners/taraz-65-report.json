@@ -1,0 +1,11 @@
+{
+  "id": 65,
+  "status": "failed",
+  "sourcePage": "https://studyinkz.kz/tr/universities/international-taraz-university-named-after-sherkhan-murtaza-160660105447",
+  "attempts": [
+    "Python: HTTPError: HTTP Error 400: Bad Request",
+    "Windows PowerShell: RuntimeError: egoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-WebRequest], WebException\n    ",
+    "Python: HTTPError: HTTP Error 404: Not Found",
+    "Windows PowerShell: RuntimeError: egoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-WebRequest], WebException\n    "
+  ]
+}

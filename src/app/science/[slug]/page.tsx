@@ -8,7 +8,7 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const section = getScienceSection(slug);
-  return { title: section ? `${section.title} | БГУ` : "Раздел не найден | БГУ", description: section?.teaser };
+  return { title: section ? `${section.title} ` : "Раздел не найден", description: section?.teaser };
 }
 export default async function ScienceDetailPage({ params }: Props) {
   const { slug } = await params;
