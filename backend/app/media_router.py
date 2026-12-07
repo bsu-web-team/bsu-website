@@ -27,7 +27,9 @@ def require_item(db, user, item_id: int, *, write: bool = False):
 def safe_image(data: bytes):
     if not data or len(data) > MAX_BYTES: raise HTTPException(413, "Image must be 1 byte to 5 MB")
     try:
-        with Image.open(BytesIO(data)) as img:
+        # formats=: Pillow only tries these decoders, so other formats (e.g. PSD, CVE in
+        # Pillow < 12.1.1) are rejected before any parsing. See Pillow security advisories.
+        with Image.open(BytesIO(data), formats=tuple(FORMATS)) as img:
             if img.format not in FORMATS: raise HTTPException(415, "Only JPEG, PNG and WEBP allowed")
             if img.width * img.height > 25_000_000: raise HTTPException(413, "Image resolution too large")
             kind = img.format

@@ -18,13 +18,19 @@ export default function TranslationsWorkspace() {
   const [sourceText,setSourceText] = useState("");
   const [notice,setNotice] = useState("");
   const [busy,setBusy] = useState(false);
-  const load = useCallback(async () => {
+  const fetchEntries = useCallback(async (): Promise<Entry[]> => {
     const response = await fetch("/api/admin-translations", {cache:"no-store"});
     const data: unknown = await response.json();
     if (!response.ok || !Array.isArray(data)) throw new Error("Не удалось загрузить каталог переводов");
-    setEntries(data as Entry[]);
+    return data as Entry[];
   }, []);
-  useEffect(() => { void load().catch(e=>setNotice(String(e))); }, [load]);
+  const load = useCallback(async () => { setEntries(await fetchEntries()); }, [fetchEntries]);
+  useEffect(() => {
+    // State is set in promise callbacks (not synchronously in the effect); ignored after unmount.
+    let active = true;
+    fetchEntries().then(data => { if (active) setEntries(data); }).catch(e => { if (active) setNotice(String(e)); });
+    return () => { active = false; };
+  }, [fetchEntries]);
   async function action(type:"save"|"translate", approve=false) {
     setBusy(true);setNotice("");
     try {
